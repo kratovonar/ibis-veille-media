@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:21:28.604Z",
+  "generatedAt": "2026-12-01T06:56:05.907Z",
   "subjects": [
     {
       "id": "saldanha-chats",
@@ -18,14 +18,14 @@
       "id": "gironde-incendies",
       "label": "Incendies Gironde · Accor",
       "status": "ALERT",
-      "nNew": 54,
+      "nNew": 24,
       "nTotal": 500,
       "byRisk": {
-        "HIGH": 94,
-        "MODERATE": 52,
-        "LOW": 354
+        "HIGH": 92,
+        "MODERATE": 53,
+        "LOW": 355
       },
-      "alerting": 6
+      "alerting": 1
     }
   ]
 }
