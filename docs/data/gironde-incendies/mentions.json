@@ -4,6 +4,150 @@
     "platform": "news",
     "language": "fr",
     "keyword": "incendies Gironde",
+    "title": "Incendies de l’été 2026 : « les sinistrés ne peuvent plus attendre », la tribune de 21 maires de Gironde et des Landes qui appellent le Parlement à agir",
+    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPdW5MWTdfQjBra2o4UUhIeU5KODZ4b2M4RXhiT2NyUjRRUVAtME9EeHRUMU5FcUp3eXVHLXNfNmZqVTByRXQ3bG44MWNQQW04QzBkZXFiME4yVDk2T1V4blQxOFFMZUJIMktKOVZpTG52bTBtSV9mZU83ckt6ODItX2xfUnNBdXNlbWxuc0xhWlpqN2kyOTVrM0dIdTdhWnBEalB0NHBLdVR3VnRGdE03UDktVXppVTgwc1pOczZOeHN6MVBvRThuOU1yTkFLODh4QUtrRGtJWFkzVmh4b1c1M1U1Mm5WRkh0ekU1Tjg1VVF5clFvYno3NS1uQ1BFeFBJY1IxaHpZSV82bkg3REd3VWZzdDFHVzVzRkVXTWNVdThncVFmdkFVWlRzYzZGQQ?oc=5",
+    "snippet": "Incendies de l’été 2026 : « les sinistrés ne peuvent plus attendre », la tribune de 21 maires de Gironde et des Landes qui appellent le Parlement à agir Sud Ouest",
+    "author": "Sud Ouest",
+    "publishedAt": "2026-12-04T17:23:54.000Z",
+    "id": "dacb83172f87c214",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "HIGH",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "fr",
+    "keyword": "incendie Gironde",
+    "title": "Incendie en Gironde : «Nous n'avons jamais abandonné Le Porge», affirme le chef des pompiers du département",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGU4bU9rY3pUYlp6SDljYlBjbEpVV2hpNGYteG5ySkdmSUZhVGZJWkdEUFFfX21oT2VBQnd3S01Pd1pKcFNXNVBTbG00VmVvMW15bVRseV9DaFpEbFpyRUFIc0dpYV9QQXlkRkRBdl9WdlI4c0tqcUZHMGlHbG9nbmZCOEF1Zmp5R1ZtNjZTb3h1WGxobktQS1djczI5b3pPTGNWRS11cko2WWZ1dVNIdDFLQnNDMkU?oc=5",
+    "snippet": "Incendie en Gironde : «Nous n'avons jamais abandonné Le Porge», affirme le chef des pompiers du département CNews",
+    "author": "CNews",
+    "publishedAt": "2026-08-06T07:00:00.000Z",
+    "id": "1719a013756b1893",
+    "sourceType": "earned",
+    "sentiment": "négatif",
+    "risk": "HIGH",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "ce motif ment sur sa platitude — croisez légèrement les yeux pour le démentir. # bordeaux",
+    "url": "https://mastodon.social/@vnatrc/117729978935143738",
+    "snippet": "ce motif ment sur sa platitude — croisez légèrement les yeux pour le démentir. # bordeaux",
+    "author": "@vnatrc",
+    "publishedAt": "2026-12-04T20:41:54.905Z",
+    "id": "1b63a122e840bb6b",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "en",
+    "keyword": "#Bordeaux",
+    "title": "✊🏽 actu militante ✊ MiCRAcosme n°43 : numéro spécial: Après 23 années de présence en rétention à Bordeaux, la Cimade a…",
+    "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:adwn7z352fvvdq5j2wjcuzae/post/3n3uiv36hue2o",
+    "snippet": "✊🏽 actu militante ✊ MiCRAcosme n°43 : numéro spécial: Après 23 années de présence en rétention à Bordeaux, la Cimade a décidé de na pas intervenir dans le nouveau méga CRA de Mérignac. Un au revoir avec ce MiCRAcosme spécial ! L'article MiCRAcosme n°43 :… #MiCRAcosme #LaCimade #Bordeaux #Mérignac MiCRAcosme n°43 : nu…",
+    "author": "@dionyzack.bsky.social@bsky.brid.gy",
+    "publishedAt": "2026-12-04T19:16:20.000Z",
+    "id": "b33edd4723c24e62",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Marrainages et parrainages pour l’Éducation Artistique et Culturelle L’Éducation Artistique et Culturelle à la Ville de…",
+    "url": "https://pubeurope.com/@bordeaux/117710586580803586",
+    "snippet": "Marrainages et parrainages pour l’Éducation Artistique et Culturelle L’Éducation Artistique et Culturelle à la Ville de Bordeaux Labellisée « 100% EAC » en 2022 par les services déconcentrés… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAquitaine # Républiquefrançaise htt…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-01T10:30:11.000Z",
+    "id": "4de17c3893e1c96f",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "À Bordeaux, la patinoire de Noël retrouve la glace Vendredi soir, au pied de la cathédrale Saint-André, les patineurs é…",
+    "url": "https://pubeurope.com/@bordeaux/117710586426595253",
+    "snippet": "À Bordeaux, la patinoire de Noël retrouve la glace Vendredi soir, au pied de la cathédrale Saint-André, les patineurs évoluaient sous les éclairages colorés de la nouvelle… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # gPress -NewsandMagazineHTMLTemplate # NouvelleAquitaine # Répu…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-01T10:30:08.000Z",
+    "id": "3eef26dafd4cbe84",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "https://www. europesays.com/fr/1345239/ Marrainages et parrainages pour l’Éducation Artistique et Culturelle # actu # A…",
+    "url": "https://pubeurope.com/@fr/117710562601012374",
+    "snippet": "https://www. europesays.com/fr/1345239/ Marrainages et parrainages pour l’Éducation Artistique et Culturelle # actu # Actualités # Bordeaux # EU # europe # FR # France # News # NouvelleAquitaine # RépubliqueFrançaise",
+    "author": "@fr@pubeurope.com",
+    "publishedAt": "2026-12-01T10:24:05.000Z",
+    "id": "299a9dde8bc8eb81",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "https://www. europesays.com/fr/1345237/ À Bordeaux, la patinoire de Noël retrouve la glace # actu # Actualités # Bordea…",
+    "url": "https://pubeurope.com/@fr/117710559142472535",
+    "snippet": "https://www. europesays.com/fr/1345237/ À Bordeaux, la patinoire de Noël retrouve la glace # actu # Actualités # Bordeaux # EU # europe # FR # France # GPressNewsAndMagazineHTMLTemplate # News # NouvelleAquitaine # RépubliqueFrançaise",
+    "author": "@fr@pubeurope.com",
+    "publishedAt": "2026-12-01T10:23:12.000Z",
+    "id": "c25103a124d2c2d8",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-04T23:17:45.322Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "fr",
+    "keyword": "incendies Gironde",
     "title": "Incendie de Saumos : du personnel de Bordeaux métropole mis à disposition pour les permis de construire en zone sinistrée",
     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRTZxSDFCSEs1TEZHSjVXbmFZZ3BMTlc4b0tNUk5WYldCTmZpWElSUjZZY1RfUWpUT3hzcndwUjZNVmlMdDdHbHQxdGQ4d1Y0RDB5WW5EUUtZX3ROMGw5TXBHWWdXQTBJNzNSbjQwTlRTNWlWQm9TN01JT3JIdFBHb1RWMHdDclBKZDlvektKSWVfRElZOHBWa0tuRE8zSi1UaHlxSkY5dkRpVk11MU44bEZUYkRNdUJZeVdqX2poakRETHhoTzJBRlJPVHlGalhxMU5nbUl2NE5zQ0g3SUNxTzJ4MG1NM0RUNFVlbFcxVlUtM3V0Y21OMGZoajU1M1VJZVdZSml1Q29sbWt4RjRhV1lkZkFOZ1dkb0lSMDFTR3pUQnBaQjNj?oc=5",
     "snippet": "Incendie de Saumos : du personnel de Bordeaux métropole mis à disposition pour les permis de construire en zone sinistrée Sud Ouest",
@@ -14,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +212,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,14 +230,14 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
     "source": "google_news",
     "platform": "news",
     "language": "fr",
-    "keyword": "incendie Gironde",
+    "keyword": "incendies Gironde",
     "title": "Incendie en Gironde : faute d’accord sur le projet de loi logement, Nathalie Delattre obtient du Premier ministre un calendrier accéléré pour les sinistrés",
     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNUTZzY0tGSzFVdXhoMkRlMDVBTV9POGs5aWFWdlo5YmhCQTE4SjBnUUx1X0ViT2tnUThfNjdUSk85UG93TWp5Wl9nZmRhX1Z1X0tXbkRNTHFfRDJXbl9ycGVKNnRqbUlnbXhrX1RXMzBmYng1clRJSURPcFA5X0lKSVRCbTFlVGhBY3BxR045OXcyMXdzTUJueGQtbTd4WVdia1BwTlhDYjVOQ0gwT0N3UlF5Z2hXS2ZoYkFNQWZpbmFwTjJLNUpXa3NqQUdZRmdpa1dUNkd6ZEVBZXdqX2VBcVc5bXVKLVpRcFB5elEteXdrbXdBUzhWbXRXeUtDM195a011aDFQSkJtN3V2c2FGRVNoQnB2VUhielo1THNhckhrNGttN1RCekgzanpJd1FhR1ZQXzRyTDNZUEZIODRBOWI3MFJHOEZyOFlsN1VEZHJXZ3M?oc=5",
     "snippet": "Incendie en Gironde : faute d’accord sur le projet de loi logement, Nathalie Delattre obtient du Premier ministre un calendrier accéléré pour les sinistrés Sud Ouest",
@@ -104,7 +248,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +266,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +284,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +302,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +320,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -194,7 +338,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -212,7 +356,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -230,7 +374,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -248,7 +392,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -266,7 +410,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -284,7 +428,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -302,7 +446,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -320,7 +464,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -338,7 +482,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -356,7 +500,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -374,7 +518,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -392,7 +536,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -410,7 +554,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -428,7 +572,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -446,7 +590,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -464,7 +608,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -482,7 +626,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -500,7 +644,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -518,7 +662,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -536,7 +680,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -554,7 +698,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -572,7 +716,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -590,7 +734,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -608,7 +752,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -626,7 +770,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -644,7 +788,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -662,7 +806,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -680,7 +824,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -698,7 +842,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -716,7 +860,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -734,7 +878,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -752,7 +896,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -770,7 +914,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -788,7 +932,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -806,7 +950,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -824,7 +968,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -842,7 +986,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -860,7 +1004,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -878,7 +1022,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-04T16:56:38.449Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -1915,8 +2059,8 @@
     "title": "Ambarès-et-Lagrave plafonne ses investissements 2027 à 2,5 M€. Face au recul des aides de l'État, du Département et de …",
     "url": "https://mastodon.social/@echoppe33/117718324748306262",
     "snippet": "Ambarès-et-Lagrave plafonne ses investissements 2027 à 2,5 M€. Face au recul des aides de l'État, du Département et de la Métropole, la mairie entend aussi réduire ses dépenses de fonctionnement de 1,2 % l'an prochain. # Bordeaux # Ambarès https:// echoppe33.fr/ambares-et-lagrav e-plafonne-ses-investissements-2027-a-2…",
-    "author": "@echoppe33@mastodon.social",
-    "publishedAt": "2026-12-02T19:18:06.000Z",
+    "author": "@echoppe33",
+    "publishedAt": "2026-12-02T19:18:06.127Z",
     "id": "c83c99e7361b9dfc",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -1933,8 +2077,8 @@
     "title": "Les habitants de cet immeuble à # Bordeaux ne font plus leurs besoins dans de l'eau potable, grâce à un système innovan…",
     "url": "https://mastodon.social/@rue89bordeaux/117718123115993869",
     "snippet": "Les habitants de cet immeuble à # Bordeaux ne font plus leurs besoins dans de l'eau potable, grâce à un système innovant de réutilisation des eaux usées. https:// rue89bordeaux.com/2026/11/pour -la-premiere-fois-a-bordeaux-les-locataires-dun-immeuble-peuvent-reutiliser-leur-eau/",
-    "author": "@rue89bordeaux@mastodon.social",
-    "publishedAt": "2026-12-02T18:26:49.000Z",
+    "author": "@rue89bordeaux",
+    "publishedAt": "2026-12-02T18:26:49.470Z",
     "id": "4ca8dc008a0bcc89",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -1969,8 +2113,8 @@
     "title": "💧 Fin des dernières restrictions d'eau en Gironde : après deux semaines de fortes pluies, la préfecture lève les mesur…",
     "url": "https://mastodon.social/@echoppe33/117717381758965798",
     "snippet": "💧 Fin des dernières restrictions d'eau en Gironde : après deux semaines de fortes pluies, la préfecture lève les mesures en vigueur. Elle demande toutefois de continuer à économiser l'eau toute l'année, pluie ou non. # Bordeaux # Environnement https:// echoppe33.fr/la-gironde-leve-s es-dernieres-restrictions-d-eau-ap…",
-    "author": "@echoppe33",
-    "publishedAt": "2026-12-02T15:18:17.283Z",
+    "author": "@echoppe33@mastodon.social",
+    "publishedAt": "2026-12-02T15:18:17.000Z",
     "id": "204ddf653fe57338",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -2635,8 +2779,8 @@
     "title": "🏠 L'État ouvre près de 2 200 places d'hébergement pour les sans-abri en Gironde cet hiver. Le préfet délégué Bachir Ba…",
     "url": "https://mastodon.social/@echoppe33/117716440452363868",
     "snippet": "🏠 L'État ouvre près de 2 200 places d'hébergement pour les sans-abri en Gironde cet hiver. Le préfet délégué Bachir Bakhti dévoile ce mercredi à Bordeaux le plan hiver 2026-2027, dans un centre Croix-Rouge qui accueille 64 personnes. # Bordeaux # Solidarité https:// echoppe33.fr/l-etat-ouvre-pres -de-2-200-places-pou…",
-    "author": "@echoppe33",
-    "publishedAt": "2026-12-02T11:18:54.054Z",
+    "author": "@echoppe33@mastodon.social",
+    "publishedAt": "2026-12-02T11:18:54.000Z",
     "id": "4e1162d64a0a806e",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -8852,150 +8996,6 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-11-27T18:09:11.477Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "https://www. europesays.com/fr/1329954/ Hop! Bordeaux : un nouveau club d’affaires qui mise sur la convivialité # actu …",
-    "url": "https://pubeurope.com/@fr/117672157152549521",
-    "snippet": "https://www. europesays.com/fr/1329954/ Hop! Bordeaux : un nouveau club d’affaires qui mise sur la convivialité # actu # Actualités # Bordeaux # EU # europe # FR # France # News # NouvelleAquitaine # PlacécoPlaceco # RépubliqueFrançaise",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-24T15:37:04.000Z",
-    "id": "12b09f81fe4d1611",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T18:09:11.477Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "Températures en hausse, étés plus secs et hivers arrosés : découvrez à quoi ressemblera le climat à Bordeaux en 2050 À …",
-    "url": "https://pubeurope.com/@bordeaux/117671952996099384",
-    "snippet": "Températures en hausse, étés plus secs et hivers arrosés : découvrez à quoi ressemblera le climat à Bordeaux en 2050 À quoi ressemblera le climat à Bordeaux à l’horizon 2050 ? Selon Météo-France, qui publie des données sur le… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # Nouvelle…",
-    "author": "@bordeaux@pubeurope.com",
-    "publishedAt": "2026-11-24T14:45:09.000Z",
-    "id": "fe85a860c95041ad",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T18:09:11.477Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "Art contemporain : cinq rendez-vous et vernissages gratuits à ne pas manquer du 24 au 29 novembre à Bordeaux et alentou…",
-    "url": "https://pubeurope.com/@bordeaux/117671952880806984",
-    "snippet": "Art contemporain : cinq rendez-vous et vernissages gratuits à ne pas manquer du 24 au 29 novembre à Bordeaux et alentour Christophe Doucet, « Maternité-oiseau », 2026, tilleul, 194x52x50 cm, visible jusqu’au 26 décembre. Christophe Doucet Talence. Et si les animaux prenaient la… # Bordeaux # FR # France # Actu # News …",
-    "author": "@bordeaux@pubeurope.com",
-    "publishedAt": "2026-11-24T14:45:07.000Z",
-    "id": "e8b1051e1f388245",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T18:09:11.477Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "https://www. europesays.com/fr/1329840/ Températures en hausse, étés plus secs et hivers arrosés : découvrez à quoi res…",
-    "url": "https://pubeurope.com/@fr/117671893688144972",
-    "snippet": "https://www. europesays.com/fr/1329840/ Températures en hausse, étés plus secs et hivers arrosés : découvrez à quoi ressemblera le climat à Bordeaux en 2050 # actu # Actualités # Bordeaux # EU # europe # FR # France # News # NouvelleAquitaine # RépubliqueFrançaise",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-24T14:30:04.000Z",
-    "id": "6479ad68aff53486",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T18:09:11.477Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#incendie",
-    "title": "https://www. europesays.com/fr/1329181/ Programme soutenu par Africom : Les USA forment 30 agents tunisiens à la lutte …",
-    "url": "https://pubeurope.com/@fr/117670332611920691",
-    "snippet": "https://www. europesays.com/fr/1329181/ Programme soutenu par Africom : Les USA forment 30 agents tunisiens à la lutte contre les feux # Actualités # EtatsUnis # ÉtatsUnisD 'Amérique # Forêt # Incendie # News # Tunisie # UnitedStates # UnitedStatesOfAmerica # US # USA",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-24T07:53:04.000Z",
-    "id": "2109a43f37ea61ba",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "MODERATE",
-    "firstSeenAt": "2026-11-27T00:37:38.190Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "RE: https:// flipboard.com/@france3regions/ france-3-nouvelle-aquitaine-4divvkmez/-/a-TvxViAQ9QVCfyfJmvUFehQ%3Aa%3A2474…",
-    "url": "https://mastodon.social/@cobrate/117685181237571763",
-    "snippet": "RE: https:// flipboard.com/@france3regions/ france-3-nouvelle-aquitaine-4divvkmez/-/a-TvxViAQ9QVCfyfJmvUFehQ%3Aa%3A2474208121-%2F0 Hein ? c'est une commande de l'office de tourisme # Bordeaux ? agréable si vous avez une clim' sinon ... on peut aussi parler des prix du foncier depuis la ligne LGV ? Jusqu'où les natifs …",
-    "author": "@cobrate@mastodon.social",
-    "publishedAt": "2026-11-26T22:49:16.000Z",
-    "id": "2040cfb8a6644d63",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T00:37:38.190Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "🏉 Choc au sommet à Chaban ! Quatrième avec 27 points, l'UBB reçoit samedi Montpellier, troisième et à égalité parfaite…",
-    "url": "https://mastodon.social/@echoppe33/117684332388756098",
-    "snippet": "🏉 Choc au sommet à Chaban ! Quatrième avec 27 points, l'UBB reçoit samedi Montpellier, troisième et à égalité parfaite. Un match pour ouvrir la 10e journée après la pause internationale, avec la troisième place en jeu. # Bordeaux # UBB https:// echoppe33.fr/l-ubb-a-27-points -comme-montpellier-joue-la-troisieme-place…",
-    "author": "@echoppe33@mastodon.social",
-    "publishedAt": "2026-11-26T19:13:23.000Z",
-    "id": "8cdd6c2b5c959940",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T00:37:38.190Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "https://www. europesays.com/fr/1329265/ Hockey sur glace (Coupe de France) : un huitième sous vigilance pour les Boxers…",
-    "url": "https://pubeurope.com/@fr/117670540934927478",
-    "snippet": "https://www. europesays.com/fr/1329265/ Hockey sur glace (Coupe de France) : un huitième sous vigilance pour les Boxers face à Cergy-Pontoise # actu # Actualités # Bordeaux # EU # europe # FR # France # News # NouvelleAquitaine # RépubliqueFrançaise",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-24T08:46:03.000Z",
-    "id": "909b181c4c850f93",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-27T00:37:38.190Z",
     "isNew": false,
     "baseline": false
   }
