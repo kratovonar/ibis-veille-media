@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T05:05:52.107Z",
+  "generatedAt": "2026-12-08T20:21:33.025Z",
   "subjects": [
     {
       "id": "saldanha-chats",
       "label": "ibis Saldanha · chats",
       "status": "RAS",
-      "nNew": 4,
+      "nNew": 6,
       "nTotal": 500,
       "byRisk": {
-        "HIGH": 23,
-        "MODERATE": 45,
+        "HIGH": 22,
+        "MODERATE": 46,
         "LOW": 432
       },
       "alerting": 0
@@ -18,12 +18,12 @@
       "id": "gironde-incendies",
       "label": "Incendies Gironde · Accor",
       "status": "ALERT",
-      "nNew": 2,
+      "nNew": 20,
       "nTotal": 500,
       "byRisk": {
-        "HIGH": 96,
-        "MODERATE": 69,
-        "LOW": 335
+        "HIGH": 89,
+        "MODERATE": 66,
+        "LOW": 345
       },
       "alerting": 1
     }
