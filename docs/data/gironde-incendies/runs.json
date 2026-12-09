@@ -1,5 +1,17 @@
 [
   {
+    "ranAt": "2026-12-09T23:24:36.547Z",
+    "status": "ALERT",
+    "nNew": 50,
+    "nTotal": 500,
+    "byRisk": {
+      "HIGH": 86,
+      "MODERATE": 79,
+      "LOW": 335
+    },
+    "isBaseline": false
+  },
+  {
     "ranAt": "2026-12-09T01:53:27.581Z",
     "status": "ALERT",
     "nNew": 24,
@@ -2384,18 +2396,6 @@
       "HIGH": 191,
       "MODERATE": 127,
       "LOW": 182
-    },
-    "isBaseline": false
-  },
-  {
-    "ranAt": "2026-08-29T19:25:31.107Z",
-    "status": "ALERT",
-    "nNew": 37,
-    "nTotal": 500,
-    "byRisk": {
-      "HIGH": 182,
-      "MODERATE": 124,
-      "LOW": 194
     },
     "isBaseline": false
   }
