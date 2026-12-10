@@ -2,6 +2,42 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "pt",
+    "keyword": "ibis styles",
+    "title": "Black Friday ALL! Hotéis ibis Styles com piscina pelo Brasil com diárias a partir de R$ 99",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXFkcTJKMzZVR1hqM0UwQ28xczJQMnNac3h1NWg0Si02Vk5NbWZnRzI3c241V3N2WE4xWXNTRm02Ykk5c1lOTjhPeXpvVkpGUDMtYnNrMkJGNkQ3SEZ5b29rdnlNZjB5VmZIWFlyUE56dVVLMHBvSmNraGZpYzNDQ1ZhNEdnVGpFSUtjMnQ5TUV0RS1WRnhtY2lRbFByVGlrdkd3?oc=5",
+    "snippet": "Black Friday ALL! Hotéis ibis Styles com piscina pelo Brasil com diárias a partir de R$ 99 Pontos pra Voar",
+    "author": "Pontos pra Voar",
+    "publishedAt": "2024-12-01T08:00:00.000Z",
+    "id": "16115a246a974e8f",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "pt",
+    "keyword": "ibis budget",
+    "title": "Hotéis Accor Ibis Budget e a promoção dos 6 mil pontos ALL – Noites extras a custo baixo",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeUg3aFBUTmd0d0lUR0NMSHphVHB5N040X0NVaVd1MjdNdzEyZHN4QUp0aERmaVg2THJzZ2NSRTVfMWdmTXQwZVZJZVNMbEdCNDNQZ3h5UEJPRDQ2eTFUOEY1QUJ6amVZZlBKS1RjbTV2Q0J2RHdJd2N6Y013QkFBTjJYYw?oc=5",
+    "snippet": "Hotéis Accor Ibis Budget e a promoção dos 6 mil pontos ALL – Noites extras a custo baixo Pontos pra Voar",
+    "author": "Pontos pra Voar",
+    "publishedAt": "2022-10-18T07:00:00.000Z",
+    "id": "cd4ba4818623d82a",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "en",
     "keyword": "Lisbon Animal House",
     "title": "Lisbon promotes responsible adoption at Pet Festival",
@@ -14,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -98,13 +134,13 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX3pTREpid1h4UzJSZHNlLWcwRmU2bVM0LVRfbGhxaU0teEFvRVA4MkJhR2ZvaVRUTmctc3NRMGttM29abkdScVZEc1ZQU0g4cG0xTS1hRXFZVlJ6aW9hc3pIY1puZ3FiQ3VwNlJmb0ZlcndfZTNEQTVTZ21pYmd1bEFsX1lBMG9SVHFUdWRTZE9Ea3huazJLdWczWFBjMEZ0NFgwb2NzT0l4RmtuMTlsbmtMUmpyUWc3X3VwSUk3aw?oc=5",
     "snippet": "Complexo ibis Piracicaba reúne pizzas artesanais, cervejas premiadas e vinhos Engenho da Notícia",
     "author": "Engenho da Notícia",
-    "publishedAt": "2026-12-09T18:09:10.000Z",
+    "publishedAt": "2026-12-09T18:13:53.000Z",
     "id": "9786a81bad391f26",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +212,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -194,7 +230,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -212,7 +248,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -230,7 +266,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -248,7 +284,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -266,7 +302,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -284,7 +320,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -4395,12 +4431,12 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Black Friday Accor oferece até 50% de desconto em hotéis até dezembro",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGg0a3U0UlBfTkU1S2xwV2tSMkZUdEdlRG1iMWQ4el9XSnJGZ1JEeG8tdEMwTjNuU0N5Ui01VERNaTNmYk0tX3RzdDZPMWVJTXBwWU52VlZ2eVRCQjlqU2Y1TTBrNk1jTlJtSUFuRThGdTRxeGRNRHlTYmhyLUowa2VKakRDRXVpOFFmdWxyZnFnT096Y0xwa2U3OUd5Vks3YjdHdGJPMnNzY0pDSGFvM0k3bkFsVWdtOFhuZGd2NkpyaWljRm5IU3QwZ1RRem8?oc=5",
     "snippet": "Black Friday Accor oferece até 50% de desconto em hotéis até dezembro Panrotas",
     "author": "Panrotas",
-    "publishedAt": "2026-11-23T16:35:00.000Z",
+    "publishedAt": "2026-11-23T08:00:00.000Z",
     "id": "24812ad15dcb4dcd",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -6555,7 +6591,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis styles",
+    "keyword": "ibis",
     "title": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2VSdngzWTFTNEE2dmNhcTNDQ1I5bXJWMlVWYnJiQ3kwWlFCc3N6dmRYb3pYRFRTc0lJTmxUT0Via2RHaUxqWmJmS3JvaUpWZXU2ODJ0NEM3V0JaZUtRYm1zSDdtanpJRlBjRTg2a2lvSUdWaS12ODhqcy1fYzNBam1la2hJbEU?oc=5",
     "snippet": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias RCN 67",
@@ -8956,42 +8992,6 @@
     "author": "CryptoRank",
     "publishedAt": "2026-10-28T07:00:00.000Z",
     "id": "04237b4325717fc3",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-10-31T20:01:03.135Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "hotel ibis",
-    "title": "Newly appointed Ibis Styles GM promises dynamic products to clients",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZXFaZ3dJOVdqS1lmM1pBR1B2SGtHVG9ON01oeVV2MXo4Z2ZBN0sxb0d3dlRUSGt6azl0VVhnYXhhNmc5RHNMaUwtSXgxS0dTTjhyRGJ6NThuLWJudk91M0k0ZHQxd3JtbkVxVFBLejd6UEVtUDc1QVNtTmE3QlFJU2k1MjdNOGZsZWwzUUdHSkotX0xjeXZXRw?oc=5",
-    "snippet": "Newly appointed Ibis Styles GM promises dynamic products to clients Capital FM Africa",
-    "author": "Capital FM Africa",
-    "publishedAt": "2023-02-27T08:00:00.000Z",
-    "id": "54428a716fed183d",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-10-31T20:01:03.135Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis styles",
-    "title": "Jose is Accor’s VP of asset management for India",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUI3RzhGek5SRU9kYUpZZWZzOE1kcWtVUUxKQzhINWY3Ujlsby01dmpsNUh4MHVyM1JwSUdmMG1TS2lYajNzcDdCb0dDdUdubHJvQ2tVVi12UThhQXNtSTlQZzhmeTJJQzBNMDdLR2NkenQzc0J4cTFlNEVZWEE4azBvQ2owQkpp?oc=5",
-    "snippet": "Jose is Accor’s VP of asset management for India Asian Hospitality",
-    "author": "Asian Hospitality",
-    "publishedAt": "2026-10-31T07:00:00.000Z",
-    "id": "587f3f13a5ffe36a",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",

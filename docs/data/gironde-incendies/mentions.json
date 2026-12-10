@@ -2,6 +2,222 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "Gironde wildfire",
+    "title": "Gironde wildfires: wind-driven blaze now heads toward the Bordeaux metropolitan area",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3Fva1F5OVNaOUpLMVRVWk51RXRZMjREWXFDSnlkaEpTMEY4TTEyX0pyYUtfYzRQQlpIa1NBaVlKQUxTMmxfaWxNUExpV0JwZU9rQWt5SzRhbTA5QW92U2t0N3NVbi14WEtwM2ROMnN6VlA1dHVLRUZvM3Z3LWJ5NFZvcXdJWXhabFNpNUI1dVRRZ2FCVnB5c1FWR2V0YXJOSGNGaEZRQ1Yxb1BnaDRzREU0QU44b3R1aFc0Z18wTk8xaDI3cE9BRFlUTWhCT1YtOGdwXzRKRzg?oc=5",
+    "snippet": "Gironde wildfires: wind-driven blaze now heads toward the Bordeaux metropolitan area Entrevue.fr",
+    "author": "Entrevue.fr",
+    "publishedAt": "2026-07-24T07:00:00.000Z",
+    "id": "b96f13a890b3df45",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "HIGH",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "en",
+    "keyword": "Gironde wildfire",
+    "title": "Wildfire burns southern Europe as Spain declares national emergency; France seeks EU help, Italy battles in Sicily",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNUZZYTdIeVFfa08xU0NselJ0WlFiczZLeGsxb2s4OVRIN3IyY3U1bElDbHAzZXF3MlVTemNMMnBRQmVYN3BiRDRlakRxY0s5WFkyUWt5NWplRWxmcXEtdTREOWtEaU1FbW5sNl9NNUNyc3Q5WVVzTWVoVDJZTmNNZGRXXzByVXZ0dU4yV1UxUVlKWmNJM0ZQQUxvalV6SnV6SW5ydGdpZVFTdmZCWHM4Yl9wVWZ4ajVXUXljSGFPMlY3XzV3Rkhud0R0ZlJnODRDa1pJcGpjcGFWMUllZ1VFN2xBbUJkTjNQenhTMDZoU1hLTWxGN2Y1NTByLVbSAYMCQVVfeXFMTlNyTEFFcTBES081aXhJcy00LXhSN1U5aTEya2x5VTlFSFJYX3ZBbzZaWGVhWFRtUFNpT1FIM0o5NVJ2LWVqbWJsVWxnQUcxNWxJRWRqM0IwOUVDMndXd2w4VFgwVmJMUmZrV1R3MGFGaWtna1c5azdMWEltUUliZGdrcjE2ZzFNbjRPc2k3WnhSUGdER0lsTm1GTDRjUUFYMGs4RzlTcDZNYVlMa0VhZllsbzdrbklMWGFMMWcyQlZJZDhmYWtTakV3a0xESUhldEpucExrQ2N1NHdjem1nVWwzQS01aE1DT0hjMHpwNDN6R1JxSFFrSDlSY3dBRm9pS3ZYYw?oc=5",
+    "snippet": "Wildfire burns southern Europe as Spain declares national emergency; France seeks EU help, Italy battles in Sicily ANI News",
+    "author": "ANI News",
+    "publishedAt": "2026-07-24T07:00:00.000Z",
+    "id": "75fb794e64000c90",
+    "sourceType": "earned",
+    "sentiment": "positif",
+    "risk": "HIGH",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "en",
+    "keyword": "#Gironde",
+    "title": "Macron veut doter la France d’un nouveau programme nucléaire d’ampleur https:// pasidupes.wordpress.com/2026/1 2/09/mac…",
+    "url": "https://pasidupes.wordpress.com/2026/12/09/macron-veut-doter-la-france-dun-nouveau-programme-nucleaire-dampleur/",
+    "snippet": "Macron veut doter la France d’un nouveau programme nucléaire d’ampleur https:// pasidupes.wordpress.com/2026/1 2/09/macron-veut-doter-la-france-dun-nouveau-programme-nucleaire-dampleur/",
+    "author": "@pasidupes.wordpress.com@web.brid.gy",
+    "publishedAt": "2026-12-09T17:08:29.000Z",
+    "id": "f1c8ccc74ed5d565",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "en",
+    "keyword": "#Gironde",
+    "title": "Gironde – Un appel à projets pour prévenir le décrochage scolaire et sécuriser les parcours des jeunes https://www. las…",
+    "url": "https://www.lasemainedespyrenees.fr/gironde-un-appel-a-projets-pour-prevenir-le-decrochage-scolaire-et-securiser-les-parcours-des-jeunes/",
+    "snippet": "Gironde – Un appel à projets pour prévenir le décrochage scolaire et sécuriser les parcours des jeunes https://www. lasemainedespyrenees.fr/girond e-un-appel-a-projets-pour-prevenir-le-decrochage-scolaire-et-securiser-les-parcours-des-jeunes/",
+    "author": "@lasemainedespyrenees.fr@web.brid.gy",
+    "publishedAt": "2026-12-09T09:47:51.000Z",
+    "id": "7926812d3700aa38",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "en",
+    "keyword": "#Gironde",
+    "title": "Forges de Tarbes – Accusée de diffamation par Europlasma, Josiane Frétier défend son droit à la parole https://www. las…",
+    "url": "https://www.lasemainedespyrenees.fr/forges-de-tarbes-accusee-de-diffamation-par-europlasma-josiane-fretier-defend-son-droit-a-la-parole/",
+    "snippet": "Forges de Tarbes – Accusée de diffamation par Europlasma, Josiane Frétier défend son droit à la parole https://www. lasemainedespyrenees.fr/forges -de-tarbes-accusee-de-diffamation-par-europlasma-josiane-fretier-defend-son-droit-a-la-parole/",
+    "author": "@lasemainedespyrenees.fr@web.brid.gy",
+    "publishedAt": "2026-12-09T16:51:00.000Z",
+    "id": "a1594792f7300daf",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "[Bordeaux Tasting] Hugues Laborde, l’électron libre À la tête des vignobles Invindia, le Gersois Hugues Laborde incarne…",
+    "url": "https://pubeurope.com/@bordeaux/117733589933710743",
+    "snippet": "[Bordeaux Tasting] Hugues Laborde, l’électron libre À la tête des vignobles Invindia, le Gersois Hugues Laborde incarne, à 30 ans, une nouvelle génération de… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAquitaine # Républiquefrançaise https://www. europesays.com/fr/13544…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T12:00:14.000Z",
+    "id": "915b1cea4ae498f7",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Aucun autre hôpital français ne rivalise avec le CHU de Bordeaux dans ces 6 disciplines médicales selon ce nouveau clas…",
+    "url": "https://pubeurope.com/@bordeaux/117733589736206983",
+    "snippet": "Aucun autre hôpital français ne rivalise avec le CHU de Bordeaux dans ces 6 disciplines médicales selon ce nouveau classement 2026 du Point Trois adresses, trois maladies et un même rang. À Pessac, l’hôpital Haut-Lévêque figure en tête du classement national… # Bordeaux # FR # France # Actu # News # Europe # EU # actu…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T12:00:11.000Z",
+    "id": "a1d112385bfc0b37",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Girondins : le coach de Marmande dévoile son plan pour affronter Bordeaux © Iconsport Girondins : comment le FC Marmand…",
+    "url": "https://pubeurope.com/@bordeaux/117733477033435347",
+    "snippet": "Girondins : le coach de Marmande dévoile son plan pour affronter Bordeaux © Iconsport Girondins : comment le FC Marmande prépare son duel face à Bordeaux Adversaire des Girondins de… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # adapté # adversaire # affronter # Blanc # coach # dévoile # e…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T11:31:31.000Z",
+    "id": "61d759c5567933eb",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Le Miro G, cargo échoué dans les Landes, est arrivé au pôle naval de Bassens : que vient-il y faire ? Par Juliette Card…",
+    "url": "https://pubeurope.com/@bordeaux/117733476614442845",
+    "snippet": "Le Miro G, cargo échoué dans les Landes, est arrivé au pôle naval de Bassens : que vient-il y faire ? Par Juliette Cardinale Publié le 5 déc. 2026 à 9h32 Il se trouvait au Verdon-sur-Mer depuis le jeudi… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # Bateau # europe # NouvelleAquitaine # po…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T11:31:25.000Z",
+    "id": "eaf49c2674866ce1",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "UBB – Rugby Scapulaire – Le groupe toulonnais pour la rencontre face à Bordeaux Franck Azéma et son staff viennent de c…",
+    "url": "https://pubeurope.com/@bordeaux/117733476093074082",
+    "snippet": "UBB – Rugby Scapulaire – Le groupe toulonnais pour la rencontre face à Bordeaux Franck Azéma et son staff viennent de communiquer un groupe de 29 joueurs retenus pour préparer la rencontre… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAquitaine # Républiquefrançaise https…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T11:31:17.000Z",
+    "id": "2f9479937fcecbbe",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Un spectacle pour lutter contre l’isolement des seniors à Cenon 05/12/2026 rédaction Cet article est réservé aux abonné…",
+    "url": "https://pubeurope.com/@bordeaux/117733475338343220",
+    "snippet": "Un spectacle pour lutter contre l’isolement des seniors à Cenon 05/12/2026 rédaction Cet article est réservé aux abonnés « Plus jamais seuls » est un spectacle créé à l’initiative des… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAquitaine # Républiquefrançaise https://ww…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T11:31:05.000Z",
+    "id": "fee60f3614fe8317",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "mastodon",
+    "platform": "mastodon",
+    "language": "und",
+    "keyword": "#Bordeaux",
+    "title": "Le CHU de Bordeaux porte plainte après une cyberattaque massive Le CHU de Bordeaux porte plainte après une cyberattaque…",
+    "url": "https://pubeurope.com/@bordeaux/117733474764639644",
+    "snippet": "Le CHU de Bordeaux porte plainte après une cyberattaque massive Le CHU de Bordeaux porte plainte après une cyberattaque massiveSur le même sujeten lectureLe CHU de Bordeaux porte… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAquitaine # Républiquefrançaise https://www. eu…",
+    "author": "@bordeaux@pubeurope.com",
+    "publishedAt": "2026-12-05T11:30:57.000Z",
+    "id": "e1fa11b351424219",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-10T06:16:39.049Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "fr",
     "keyword": "incendies Gironde",
     "title": "Quatre mois après le mégafeu, la forêt de Gironde en chantier et \"déjà dans l'après\"",
@@ -14,7 +230,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +248,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +266,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +284,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +302,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +320,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +338,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +356,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +374,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +392,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -194,7 +410,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -212,7 +428,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -230,7 +446,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -248,7 +464,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -266,7 +482,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -284,7 +500,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -302,7 +518,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -320,7 +536,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -338,7 +554,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -356,7 +572,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -374,7 +590,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -392,7 +608,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -410,7 +626,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -428,7 +644,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -446,7 +662,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -464,7 +680,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -482,7 +698,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -500,7 +716,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -518,7 +734,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -536,7 +752,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -554,7 +770,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -572,7 +788,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -590,7 +806,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -608,7 +824,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -626,7 +842,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -644,7 +860,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -662,7 +878,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -680,7 +896,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -698,7 +914,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -716,7 +932,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -734,7 +950,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -752,7 +968,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -770,7 +986,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -788,7 +1004,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -806,7 +1022,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -824,7 +1040,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -842,7 +1058,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -860,7 +1076,7 @@
     "sentiment": "négatif",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -878,7 +1094,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -896,7 +1112,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-09T23:24:36.547Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -4579,8 +4795,8 @@
     "title": "# climat # chaleur # France # canicule # record # annee2026 # ChangementClimatique # Ete2026 # feux # gironde # DessinD…",
     "url": "https://mastodon.social/@pezdessinateur/117727640468047729",
     "snippet": "# climat # chaleur # France # canicule # record # annee2026 # ChangementClimatique # Ete2026 # feux # gironde # DessinDePresse # dessin",
-    "author": "@pezdessinateur",
-    "publishedAt": "2026-12-04T10:47:12.730Z",
+    "author": "@pezdessinateur@mastodon.social",
+    "publishedAt": "2026-12-04T10:47:12.000Z",
     "id": "dd76cd163c568f24",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -4597,8 +4813,8 @@
     "title": "Malgré l'opposition des familles de victimes de l'attentat de Trappes à la présence d'élus # RN , la sénatrice de # Gir…",
     "url": "https://mastodon.social/@rue89bordeaux/117727321536699145",
     "snippet": "Malgré l'opposition des familles de victimes de l'attentat de Trappes à la présence d'élus # RN , la sénatrice de # Gironde Edwige Diaz participe à l'hommage national en cours aux Invalides. https:// rue89bordeaux.com/2026/12/atte ntat-de-trappes-les-familles-de-victimes-denoncent-la-presence-du-rn-et-dedwige-diaz-a-l…",
-    "author": "@rue89bordeaux",
-    "publishedAt": "2026-12-04T09:26:06.229Z",
+    "author": "@rue89bordeaux@mastodon.social",
+    "publishedAt": "2026-12-04T09:26:06.000Z",
     "id": "e8499d8376b29309",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -8780,222 +8996,6 @@
     "sentiment": "positif",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-01T06:56:05.907Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Bordeaux",
-    "title": "Le Marché de Noël des Bordeaux 2026 Planète Bordeaux Beychac-et-Caillau – 12 décembre 2026 Agenda Gironde Beychac-et-Ca…",
-    "url": "https://pubeurope.com/@bordeaux/117693543845502342",
-    "snippet": "Le Marché de Noël des Bordeaux 2026 Planète Bordeaux Beychac-et-Caillau – 12 décembre 2026 Agenda Gironde Beychac-et-Caillau Le Marché de Noël des Bordeaux 2026 Planète Bordeaux Beychac-et-Caillau samedi 12 décembre 2026 ·… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # europe # NouvelleAqu…",
-    "author": "@bordeaux@pubeurope.com",
-    "publishedAt": "2026-11-28T10:15:59.000Z",
-    "id": "4232e32f02e34fff",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-12-01T06:56:05.907Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "fr",
-    "keyword": "incendie Gironde",
-    "title": "Incendie dans une résidence, véhicules détruits : à Bordeaux, un conducteur ivre et sans permis sème le chaos et finit en garde à vue",
-    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbDFlQ2M0WklBdk9kb1BfZlJaMTcxQUpVb2xfelQ1bzV6X3phMjZOUzZ0X1JuZFRZMGZYM0lTdVdmNVA3SDNJb0hZY3BSRDRPRjFhc0wxOWFCVUNWTlR0NUV3c1Vwa1N5RUZYdlRXTTMxOERaYWE2WjJKMXRjYXRFSEw3UzRTZmJobGR2eDFfV01ESW5QNG10SnUyek15aUZrWGtBU19LLUdoQ0NFNzlCeDJ1QkhKSVIydldOQlFRSkdZQkJ2ZG9HekZCa0w2alV4QUZOLXl3VUR1RlUwY2xmeVJ4S0VWaXhtanktUHdVd25JcXI5bHJsSjY0bjRaVmhDM3ZXQndBMlg4NnVWUEJObg?oc=5",
-    "snippet": "Incendie dans une résidence, véhicules détruits : à Bordeaux, un conducteur ivre et sans permis sème le chaos et finit en garde à vue Sud Ouest",
-    "author": "Sud Ouest",
-    "publishedAt": "2026-11-30T17:24:57.000Z",
-    "id": "79ec6cf68b98b1ed",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "HIGH",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "fr",
-    "keyword": "incendie Gironde",
-    "title": "Mégafeux : quatre ans de \"perdus\" et un sentiment d'abandon avant la présidentielle",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTlZweG5rUFBFRm1XdGtnSkFPcjJNb1paN1M2ZEREMDBVaThLMndsemUwTHFtRGpsRlo1N2RCcmd3TFVSS0x2QnFzV1F5Q3ZvcWg4TDF2MjlJVXU5YjAya1NRVzRsVGtJeFZaRUdjVDE0Ujh4OWVYTVQyWVQ3SlJ5OG5JeVFKQi1LbFYxUkg2eDMzUU52V0dZYWMwd0VHVWtESDhaZi1sa3oweE1yRWZKSTl4TEt3aXk2SGtHWHk4eHlKUnZKbXVRclY1Wnc0dDhnV3Vvd3hYWXg?oc=5",
-    "snippet": "Mégafeux : quatre ans de \"perdus\" et un sentiment d'abandon avant la présidentielle Orange Actualités",
-    "author": "Orange Actualités",
-    "publishedAt": "2026-11-28T09:07:42.000Z",
-    "id": "d8d2718b61169888",
-    "sourceType": "earned",
-    "sentiment": "négatif",
-    "risk": "HIGH",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "fr",
-    "keyword": "incendie Gironde",
-    "title": "Un incendie se déclare dans cette station de forage au sud de Bordeaux : \"Le feu maîtrisé dans les meilleurs délais\"",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNY1NvdTZzSk9nX3VFYkNncmpiRVBVeHl6VWNjZElhTlBPTjZ4LVZXSFE5ZjVBOEM1elBNT2tZd1hYTlpfLXVLZDVqN2xQcWdCTzlFaFd4TU8zSDhvX1U5NEgxMEs0S04zUzN5V19Kc081aXUzQzBIaGo0Q2VwYVNwWXRUelA0aTh3SjFyREx2My00bHdqd0VKZkdtYU8zZkd2WWRhZ21TWENaal94LXhyWGFXa3ZSTDg5WkhnMlkySF9BZjZZbm5kaTE2YnAxd3k3bmpQbVpMX2JzdTdfZ296dDVpVFdxdmJGVWJyM0pkZzJ3UUw4Uy10Q0UwT2NmcjFyTkdrb3dR?oc=5",
-    "snippet": "Un incendie se déclare dans cette station de forage au sud de Bordeaux : \"Le feu maîtrisé dans les meilleurs délais\" Actu.fr",
-    "author": "Actu.fr",
-    "publishedAt": "2026-11-30T15:19:41.000Z",
-    "id": "1d33a6675b90608c",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "HIGH",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Gironde",
-    "title": "Langon - pont suspendu 5, # Gironde Ponts sur la Garonne between circa 1900 and circa 1910 # CartePostaleAncienne 👉 ht…",
-    "url": "https://piaille.fr/@cartorum/117705927857170483",
-    "snippet": "Langon - pont suspendu 5, # Gironde Ponts sur la Garonne between circa 1900 and circa 1910 # CartePostaleAncienne 👉 https:// cartorum.fr/carte-postale/2578 9/langon-pont-suspendu-5",
-    "author": "@cartorum@piaille.fr",
-    "publishedAt": "2026-11-30T14:45:24.000Z",
-    "id": "b4b9b1ad63f753dd",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "en",
-    "keyword": "#Gironde",
-    "title": "Gironde – Lège-Cap-Ferret : la justice valide finalement les permis de construire contestés avenue du Monument-Salins h…",
-    "url": "https://www.lasemainedespyrenees.fr/gironde-lege-cap-ferret-la-justice-valide-finalement-les-permis-de-construire-contestes-avenue-du-monument-salins/",
-    "snippet": "Gironde – Lège-Cap-Ferret : la justice valide finalement les permis de construire contestés avenue du Monument-Salins https://www. lasemainedespyrenees.fr/girond e-lege-cap-ferret-la-justice-valide-finalement-les-permis-de-construire-contestes-avenue-du-monument-salins/",
-    "author": "@lasemainedespyrenees.fr@web.brid.gy",
-    "publishedAt": "2026-11-30T08:28:17.000Z",
-    "id": "95b5d62431214e19",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "en",
-    "keyword": "#Gironde",
-    "title": "Rugby – Les résultats des rencontres du week-end (28 et 29 novembre 2026) https://www. lasemainedespyrenees.fr/rugby- l…",
-    "url": "https://www.lasemainedespyrenees.fr/rugby-les-resultats-des-rencontres-du-week-end-28-et-29-novembre-2026/",
-    "snippet": "Rugby – Les résultats des rencontres du week-end (28 et 29 novembre 2026) https://www. lasemainedespyrenees.fr/rugby- les-resultats-des-rencontres-du-week-end-28-et-29-novembre-2026/",
-    "author": "@lasemainedespyrenees.fr@web.brid.gy",
-    "publishedAt": "2026-11-29T16:23:30.000Z",
-    "id": "93d3421538e072e5",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Gironde",
-    "title": "# Photographie # Photography # Chevreuil # Roe # Nature # Wildlife # RO_Teich # LeTeich # BassinArcachon # Gironde",
-    "url": "https://piaille.fr/@fmbdx/117702194973265787",
-    "snippet": "# Photographie # Photography # Chevreuil # Roe # Nature # Wildlife # RO_Teich # LeTeich # BassinArcachon # Gironde",
-    "author": "@fmbdx@piaille.fr",
-    "publishedAt": "2026-11-29T22:56:05.000Z",
-    "id": "419fd87218e2d4dd",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Gironde",
-    "title": "https://www. europesays.com/fr/1336792/ « L’IA me dit qu’il y a du cyanure dans un trognon de pomme »… Les centres anti…",
-    "url": "https://pubeurope.com/@fr/117688738971785778",
-    "snippet": "https://www. europesays.com/fr/1336792/ « L’IA me dit qu’il y a du cyanure dans un trognon de pomme »… Les centres antipoison saturés d’appels depuis cet été # Actualité # Aquitaine # Bordeaux # Empoisonnement # FR # France # gironde # Health # IntelligenceArtificielle (IA) # NouvelleAquitaine # Poison # Santé # Socié…",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-27T13:54:03.000Z",
-    "id": "401a53795ae2887a",
-    "sourceType": "earned",
-    "sentiment": "négatif",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Gironde",
-    "title": "Bordeaux : CDiscount dans les starting block pour Noël Depuis quelques semaines, c’est le branle-bas de combat au sein …",
-    "url": "https://pubeurope.com/@bordeaux/117688349900606369",
-    "snippet": "Bordeaux : CDiscount dans les starting block pour Noël Depuis quelques semaines, c’est le branle-bas de combat au sein du siège, basé à Bordeaux, et dans les… # Bordeaux # FR # France # Actu # News # Europe # EU # actu # Actualités # bordeauxmétropole # CDiscount # europe # gironde # jeux # jouets # Noël # NouvelleAqu…",
-    "author": "@bordeaux@pubeurope.com",
-    "publishedAt": "2026-11-27T12:15:06.000Z",
-    "id": "42d5eb2580ae45d9",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#Gironde",
-    "title": "https://www. europesays.com/fr/1336612/ Bordeaux : CDiscount dans les starting block pour Noël # actu # Actualités # Bo…",
-    "url": "https://pubeurope.com/@fr/117688302477236172",
-    "snippet": "https://www. europesays.com/fr/1336612/ Bordeaux : CDiscount dans les starting block pour Noël # actu # Actualités # Bordeaux # BordeauxMétropole # CDiscount # EU # europe # FR # France # gironde # jeux # jouets # News # Noël # NouvelleAquitaine # RépubliqueFrançaise",
-    "author": "@fr@pubeurope.com",
-    "publishedAt": "2026-11-27T12:03:02.000Z",
-    "id": "a44337228b57c5ad",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "mastodon",
-    "platform": "mastodon",
-    "language": "und",
-    "keyword": "#incendie",
-    "title": "🔥 Hôtel de ville de Namur en feu : les guichets sont fermés, voici les documents à obtenir en ligne Composition de mén…",
-    "url": "https://mastodon.social/@lebienheureux/117702902139667925",
-    "snippet": "🔥 Hôtel de ville de Namur en feu : les guichets sont fermés, voici les documents à obtenir en ligne Composition de ménage, certificat de résidence, acte de naissance : ce qui se télécharge chez soi, ce qui attend la commune, et ce qu’on sait de la réouverture. https:// lebienheureux.be/2026/11/namur -incendie-hotel-d…",
-    "author": "@lebienheureux",
-    "publishedAt": "2026-11-30T01:55:55.794Z",
-    "id": "28f22d1cd27b5cf6",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "HIGH",
-    "firstSeenAt": "2026-11-30T21:21:28.604Z",
     "isNew": false,
     "baseline": false
   }
