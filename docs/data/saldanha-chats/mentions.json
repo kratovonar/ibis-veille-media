@@ -2,6 +2,24 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "Racha, Ghanny star as Scarlet Ibis claim U-23 title",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGFFLWRraTdPTUxVNk9JN01uenNJVUFEak9fTWk0RXR1M2lmSUlkT19aLTI0SkxrUk9tWWdUMlhHalNBM2Z0TGE5NjE4aE1hQUZlLXM0LXU4U3E4ZFZnc2dWZWFwU3dKSzBBUXRFVXpPcURiYmJ0TW5GM0d4Slc5MXdabHdkb0xBX1ZZdUpjazM1V2lqbXRVdkVjLS1ZWnIxcDFuRkhjZTQ?oc=5",
+    "snippet": "Racha, Ghanny star as Scarlet Ibis claim U-23 title Trinidad Guardian",
+    "author": "Trinidad Guardian",
+    "publishedAt": "2026-12-12T04:17:50.000Z",
+    "id": "1979c42fc26e8fdd",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-13T06:27:49.546Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Casa dos Animais de Lisboa",
     "title": "Sem-abrigo em Lisboa foi «filmado» a dar a única comida que tem, ao seu cão",
@@ -14,7 +32,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,14 +86,14 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis",
+    "keyword": "ibis hotel",
     "title": "Ibis Hotel Number of Employees 2026 | Employee Count & Headcount Data",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3Vm1LOHlUX3lJVnU2NURpZEM0enFXQk84STlOVWtiOWJDRVFQQ1RrN0xxWDFhN2x0MHVZc0VvcTJZNEV1NUxsbkpDNEpKNmVyV3o0YUdUaTk4aWxWamVxY1J6UzViYVJEV3c?oc=5",
     "snippet": "Ibis Hotel Number of Employees 2026 | Employee Count & Headcount Data Revelio Labs",
@@ -86,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -152,13 +170,13 @@
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMV94ZFc2Z1Bud19zbFhzUVBqY2VDbVN0WnhQVHlKV3hnYUlWNG5MMGFQbHBfSHdWQkUzbVpsWjJtUHBSalo1MldRUl9NektMQ1BuemRyaDE0aU9BemNEMHJSUkt3ZHlNanZEOTFDTUdaTmJaWFN2R21qeWxjaTFCcU8tcGJVeV9Ta3ZUQjJ5ZTQ2UGpYS2FZcA?oc=5",
     "snippet": "ibis Styles Manila brings holiday hues to Araneta City thephilbiznews",
     "author": "thephilbiznews",
-    "publishedAt": "2026-12-04T02:07:25.000Z",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
     "id": "079dd8b89561cd5f",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-13T00:00:29.526Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -2420,7 +2438,7 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjlaRVpXS3QtcXUzdUxEa1FSQ2VjZ2dJSjVxUkpCN3JnQWZDM3lXb0w4MmVDRklMS3VFNTM0NExNdVZjQkxtTGl4ekN2QU1aMlZ5cEtVQWpXUzFBcEpjMmZ1U0lLRi1YQjgzdEdhYm5SZlRsam9SSm9tdnloNDk2LUg2TnpQdVdFSUc0?oc=5",
     "snippet": "ibis Styles Johor Iskandar Puteri has 152 rooms near LEGOLAND Citizens Journal Malaysia",
     "author": "Citizens Journal Malaysia",
-    "publishedAt": "2026-12-03T02:00:00.000Z",
+    "publishedAt": "2026-12-03T08:00:00.000Z",
     "id": "1972edcd0a2240fd",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -7113,7 +7131,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis styles",
+    "keyword": "ibis",
     "title": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2VSdngzWTFTNEE2dmNhcTNDQ1I5bXJWMlVWYnJiQ3kwWlFCc3N6dmRYb3pYRFRTc0lJTmxUT0Via2RHaUxqWmJmS3JvaUpWZXU2ODJ0NEM3V0JaZUtRYm1zSDdtanpJRlBjRTg2a2lvSUdWaS12ODhqcy1fYzNBam1la2hJbEU?oc=5",
     "snippet": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias RCN 67",
@@ -7491,7 +7509,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "hotel ibis",
+    "keyword": "ibis",
     "title": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcS1rZnI4R1RqWUFINGI2LWVINlJyTHFqQkFEYk5HWWNMUFJvV1JyWDFiNi0wVkJsR19EWHpkcXFmV3FsdEpBZXloUW9Gb0E3OHlpYjBDZjBFa0FHQkpPTG1VOWY0SkpBYjJUbGhLNkRYMVN3QU84M2JsOXhUOE1TdEV3VWNfb3ZLaWxaZFFqX19vNllBVkpfSXFzZ0xrYldhaFVDLVFfNUk4YmlHNU9MRlVWUkhLZlNQWFlza0stMA?oc=5",
     "snippet": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu Agora Floripa",
@@ -8977,24 +8995,6 @@
     "sourceType": "earned",
     "sentiment": "négatif",
     "risk": "MODERATE",
-    "firstSeenAt": "2026-11-03T16:11:37.411Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis",
-    "title": "Australia's central bank lifts rates to 18-year high, split vote points to pause ahead",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdDFNYkJKRm5naVp3cUhoWmRKMThvams1a0xOMEJnY1pnUk03TUp6c1g1aXprX0R6aFppcDQzSDAzZFJ4R0xhQnJ4cDI5TmdSNUJIdXJpbzFvM0pTbmIyRWhrSC0yVHo3LVNSb3ZFRFB6YjlHUnFBalJqYVFxYU42SGxqc0FvcGhocURzM2Z1a1NnR1NOQXZVV0h1VzVaQS1MRGdQTmYyYVhiX0gzRkVPbmFhVl9FUmZXSEZ5U0dRZjlTNWg2bTVIaUh2NVU4eVVoYUFIQw?oc=5",
-    "snippet": "Australia's central bank lifts rates to 18-year high, split vote points to pause ahead The Standard (HK)",
-    "author": "The Standard (HK)",
-    "publishedAt": "2026-11-03T06:26:56.000Z",
-    "id": "7357a43793a448c1",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
     "firstSeenAt": "2026-11-03T16:11:37.411Z",
     "isNew": false,
     "baseline": false
