@@ -3,6 +3,42 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
+    "keyword": "Casa dos Animais de Lisboa",
+    "title": "Casa dos Animais de Lisboa moderniza infraestruturas",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNaW5SOTBvbzY3NmNPN0p4VGZyVS1mYVJocU5mQk00QmZqd284MmxWY1I4MktVWjVjZWhsUnpJLUdvdGVmMU1seGNib29TWTFORDhvazJpZ29SY3lDNmNHTXlYaXdvdGVhRWVsOG1xNU5SZVFlNEdMM2s5cGJ4dkVzdnRWOGpaX1N5LUVpVmZlNTVaZkdjc3FpOGY4b0NKemY2YXZCOHo1XzNydEtEVXVrZ3hmWEZtQm9Yc0ZFenF5QVpuUDBwaWFEbnFFVWhKRV81ZDBKMXMwQ0N1V0pURFNQdExFS1Uta3EzQkdwem9sQkQ5RGUyc0xGTEtvTnNVT3RnbEh1dVloSzlGUUZHYkE?oc=5",
+    "snippet": "Casa dos Animais de Lisboa moderniza infraestruturas Municipio de Lisboa",
+    "author": "Municipio de Lisboa",
+    "publishedAt": "2024-12-12T08:00:00.000Z",
+    "id": "40aa11f9d02968bd",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "MODERATE",
+    "firstSeenAt": "2026-12-14T06:28:36.437Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "UPDATE FROM AUGUST 1ST: BACKYARD WHITE IBIS RETURNED THIS MORNING! 🤍🌿✨ Update to my August 1st post—look who came back to visit by the water this morning! 🤍🌿 I have recognized this sweet American White Ibis for a few years by ...",
+    "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNMEtxRFVnc1RROHozSTVqaGZaME80V3FJcmJFZjB3R2xaaUJjVm1wTVlTcnZFQWV5eDBfRnhJUkpWMFZrYlRBbDZ3Ujk3ekxCWXU0bnBONGtHR3BhWlVLYTFDbGVOcjdtdmZuM1BXSEJNRWo2T1ZSNGRJQUVqcUdfY2gySXFHVUVpcDY5cWtFbWhGLUZiUnBsdkRNUDY2NDNLYnVzcEhzRF9TV1dpcnUwR3MtME9idzFReTkweGp2cTVkUHljR3Nva09HUnhBdkgtSk1BN0xCb2xPR2RLN2J3OFloYnVSWlFvX0d4TGFSSXBtNkpXb3J5TG5DamNRaUo5V1llUnczNHNyN1dhNFhQNXZyTi1qZjcxZVJXY0tPOTJxNnUwcEE3N2FSLWFqc0dFaWM5OW9CZGFZTlBqWU5qQnRpRVpEQ3UtOWhOZS1uNndrWkFEd1N0ZGNKR01ZMGRrTTExRzVMWWIzeHBxNmx3cFd1N3VzYUxac0FkaGFqdVhzTkZHcE91VjdOYVR3ay0t?oc=5",
+    "snippet": "UPDATE FROM AUGUST 1ST: BACKYARD WHITE IBIS RETURNED THIS MORNING! 🤍🌿✨ Update to my August 1st post—look who came back to visit by the water this morning! 🤍🌿 I have recognized this sweet American White Ibis for a few years by ... NewsBreak: Local News & Alerts",
+    "author": "NewsBreak: Local News & Alerts",
+    "publishedAt": "2026-12-13T22:11:25.000Z",
+    "id": "72fcacde13ef7eb6",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-14T06:28:36.437Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "pt",
     "keyword": "Junta de Freguesia de Arroios",
     "title": "Arroios tem bancos de rua que recolhem água da chuva para regar jardins ou lavar ruas",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDgxNWdQX1N2R2lwWjRqVGo2eUgtcFFZbTFnT3UwS2RFSGUzSVpkeTRYM2pEZ0VtTzhNa1BxRVhpQ3oyNkJxUU4xSHBqcWxZUHJnc05TWHRtbnJ0S2RQWVl5Ymlfc095elQxd0gzZDhLZU1VXzhBTlpfbWh3VWxkMXFpcm4taUJfckMwZndlVEVOVTc3blNDeXpGSXZtSFllNjRocVg3SnZhdGNYcnYyMDhZcmd0VTN0VHZR?oc=5",
@@ -14,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-13T23:44:20.955Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -183,7 +219,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis budget",
+    "keyword": "ibis",
     "title": "Aproveite diárias a partir de R$ 130 em hotéis ibis pelo Brasil",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CQ2M0dXNrYVprSkxUdzVWRnAwbjNWZG5fX0hkNXd5VlMwYW5oSURocWNjdTBhSjJOZDZvVjZnRjdxdXB4Nzh2MjNCRGVUc21fRUUyajRmaUZPMTFaWURWM3lYbHpka2lISldKcGZIbXBnRmxwZVpRNUJ2NXcxUQ?oc=5",
     "snippet": "Aproveite diárias a partir de R$ 130 em hotéis ibis pelo Brasil Pontos pra Voar",
@@ -1767,7 +1803,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis budget",
+    "keyword": "ibis",
     "title": "Aproveite os novos hotéis ibis budget no ALL Accor com diárias a partir de R$ 128",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaG1nQjF4UzM2MDFyeVo2X0tHU3NjT1BtYmhhMnRUZlJPdExCaThiZDdVSFlxQThMUnFTZ0N5UVVZbnE2UW5YT0JRVXlBdHRNbDRSbVhkeG5zVmdVZHpoZmdVd25sdVpKY3RQa1ltbWlGRXJJMm5aMUZYdXpJMlpmUkJmME04R01XUnVyUHpub253cHUxbHhUSmxuS2U?oc=5",
     "snippet": "Aproveite os novos hotéis ibis budget no ALL Accor com diárias a partir de R$ 128 Pontos pra Voar",
@@ -4611,7 +4647,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis budget",
+    "keyword": "ibis",
     "title": "Black Friday ALL Accor! Reserve hotéis ibis pelo Brasil com diárias a partir de R$ 103",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaU5wdlRwcnJHNnRIVjY0ZW1yZ3VUd1gwd2M0MjR2ZDJnMTlzX0E5RUQ4enlmRjZocXNUcGR3QmdKZldLcGxETDFiTG9RaU1TenB5UnNfVmtJQVRCZG1TVXNGa3dDWkFEanVrcXdoZzRNZHktVS1qNGR0UE5Xa1hNUHAyMXBNNFBjdm8xdENWWmMwVUJ6WG1WbkF3?oc=5",
     "snippet": "Black Friday ALL Accor! Reserve hotéis ibis pelo Brasil com diárias a partir de R$ 103 Pontos pra Voar",
@@ -6663,7 +6699,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis hotel",
+    "keyword": "ibis",
     "title": "Ibis to boost its European presence with 20+ new hotel openings",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JbXkwc2Y0dUt2TzEzTHE3S0NWM1l1S2I4VDFjLTRmOTdFUzBFRjVNNVpMWUpSWkk0emQ5N0VwR3ozLUVQZjJDajVoUnBXbktnWUw1cGQzdE5vekdoSmRNZHZHdGVqMTZYLVZ2ZzZB?oc=5",
     "snippet": "Ibis to boost its European presence with 20+ new hotel openings TravelMole",
@@ -7275,7 +7311,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2VSdngzWTFTNEE2dmNhcTNDQ1I5bXJWMlVWYnJiQ3kwWlFCc3N6dmRYb3pYRFRTc0lJTmxUT0Via2RHaUxqWmJmS3JvaUpWZXU2ODJ0NEM3V0JaZUtRYm1zSDdtanpJRlBjRTg2a2lvSUdWaS12ODhqcy1fYzNBam1la2hJbEU?oc=5",
     "snippet": "Hotel em Bonito aposta em estrutura para receber famílias durante feriados e férias RCN 67",
@@ -7653,7 +7689,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis",
+    "keyword": "hotel ibis",
     "title": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcS1rZnI4R1RqWUFINGI2LWVINlJyTHFqQkFEYk5HWWNMUFJvV1JyWDFiNi0wVkJsR19EWHpkcXFmV3FsdEpBZXloUW9Gb0E3OHlpYjBDZjBFa0FHQkpPTG1VOWY0SkpBYjJUbGhLNkRYMVN3QU84M2JsOXhUOE1TdEV3VWNfb3ZLaWxaZFFqX19vNllBVkpfSXFzZ0xrYldhaFVDLVFfNUk4YmlHNU9MRlVWUkhLZlNQWFlza0stMA?oc=5",
     "snippet": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu Agora Floripa",
@@ -8960,42 +8996,6 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-11-04T16:14:58.259Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "ibis",
-    "title": "Conheça o Norte do Brasil! Confira hotéis com diárias a partir de R$ 130",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORnpHeVVYdkdJTG8xSXduRlJ0SVR0NzRfUjlhNTV3UTEteVJSd1FPbnNyYzgtZEFwamtoMmplblJrMTZoaUVPWFMxWFhSYm9pbzZiVmhIOUswQ3lpd2l3ZTc0aGM5d2FubnFpbGZkRV8wVzF3eXVjYkgtSzRveUNpaTZ1dW04aWc?oc=5",
-    "snippet": "Conheça o Norte do Brasil! Confira hotéis com diárias a partir de R$ 130 Pontos pra Voar",
-    "author": "Pontos pra Voar",
-    "publishedAt": "2026-11-03T22:00:11.000Z",
-    "id": "32186de0eb4a4c8d",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-03T21:48:11.228Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis",
-    "title": "Video: Jeff Kendall-Weed Rides Durango, Colorado on a 1995 Ibis Mojo Ti",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdVQ1UmpHMVJpX3JxZnZKUDdaY1M5LTVpNGNGNTMtQXEwX3NoekdKSEZ0cXBTQTNwMzNQS1prOUt0ZFA1a1BLRjcyQVYyODk2bjVYaC1Kd25yblFnNkZIdlV5NlZQT0cwU012bFdhZTBWYTNXYlZhRXU1N1p2STFKMWUxclBpNnNpNy1iUXNnZjRVWFRpTWwta1NjdDgwZ0U1TTdz?oc=5",
-    "snippet": "Video: Jeff Kendall-Weed Rides Durango, Colorado on a 1995 Ibis Mojo Ti Pinkbike",
-    "author": "Pinkbike",
-    "publishedAt": "2018-12-19T08:00:00.000Z",
-    "id": "ae6ea6103ee3d835",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-03T21:48:11.228Z",
     "isNew": false,
     "baseline": false
   }
