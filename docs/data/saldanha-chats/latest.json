@@ -1,78 +1,23 @@
 {
   "subjectId": "saldanha-chats",
   "subjectLabel": "ibis Saldanha · chats",
-  "generatedAt": "2026-12-15T04:59:54.413Z",
+  "generatedAt": "2026-12-15T12:45:08.821Z",
   "status": "RAS",
   "isBaseline": false,
   "alertThreshold": "HIGH",
-  "alertSince": "2026-11-15T04:59:54.413Z",
+  "alertSince": "2026-11-15T12:45:08.821Z",
   "alertWindowDays": 30,
-  "nextRun": "2026-12-15T08:17:00.000Z",
+  "nextRun": "2026-12-15T16:17:00.000Z",
   "counts": {
     "total": 500,
-    "new": 3,
+    "new": 0,
     "byRisk": {
       "HIGH": 22,
       "MODERATE": 48,
       "LOW": 430
     }
   },
-  "newMentions": [
-    {
-      "source": "google_news",
-      "platform": "news",
-      "language": "pt",
-      "keyword": "ibis",
-      "title": "Barcelona à vossa escala: por dentro do maior hotel da marca Ibis Budget da Península Ibérica",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zZnZxZTdVa3lWZmF3NE1TZ1NrNmRZVHdqOWs5cVZzRFBxOE1iQVpRZFpSZ3IxQkFfdDZnSGVHYVVxWWExZWpGU0JuSktKcjZZQ0xsV2w1RUZxVVE2NmpOUnlfb09fckttcXg2NUs3QWNVWm8?oc=5",
-      "snippet": "Barcelona à vossa escala: por dentro do maior hotel da marca Ibis Budget da Península Ibérica Echo Boomer",
-      "author": "Echo Boomer",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "id": "808dabf15d9698b1",
-      "sourceType": "earned",
-      "sentiment": "neutre",
-      "risk": "LOW",
-      "firstSeenAt": "2026-12-15T04:59:54.413Z",
-      "isNew": true,
-      "baseline": false
-    },
-    {
-      "source": "google_news",
-      "platform": "news",
-      "language": "pt",
-      "keyword": "ibis",
-      "title": "Hotéis ibis em São Paulo: confira diárias a partir de R$ 161",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9saGdTSndoOVhEV1B3b2JVcjBkSlpvQzFBTVpOR2J1bmR3a3ZKWWZxV0xHaGFlQm5NQ1d6VXJwVlBadTRtUml5Ymp1TWVwSFVVZmw2SURaMzdZODZwSkt5bjNkVjZkMmV5ajVwbzFDaG9CUTJNNXdoMUg4YlR4blE?oc=5",
-      "snippet": "Hotéis ibis em São Paulo: confira diárias a partir de R$ 161 Pontos pra Voar",
-      "author": "Pontos pra Voar",
-      "publishedAt": "2026-12-14T22:00:24.000Z",
-      "id": "db5a2c29a101d1a9",
-      "sourceType": "earned",
-      "sentiment": "neutre",
-      "risk": "LOW",
-      "firstSeenAt": "2026-12-15T04:59:54.413Z",
-      "isNew": true,
-      "baseline": false
-    },
-    {
-      "source": "google_news",
-      "platform": "news",
-      "language": "pt",
-      "keyword": "ibis budget",
-      "title": "ibis budget Praia de Iracema inaugurado em solenidade festiva e com pompa - Portal IN",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEhXVjljS3BfN3dzcnl1dERLeEVzWDMyS016bWhpQ25PX1hXM1ZHbHNfNFNzNlRDSi1SdFhXUkVQN2pHaUdMWXhUZHI2d0hRUmVGTVRtc2VYVk1BeEN6ck1SeklKQUMyZHBicU5fWkd3ODZqUW5lQVpMZkNFdlo3dkUwRjhvSGRiM2N6SVJfODBpWVhYQ0I1czB3Z051Zy1kYnRGZUpHQlJhRzl1dEs2bA?oc=5",
-      "snippet": "ibis budget Praia de Iracema inaugurado em solenidade festiva e com pompa Portal IN - Pompeu Vasconcelos",
-      "author": "Pompeu Vasconcelos",
-      "publishedAt": "2021-09-30T07:00:00.000Z",
-      "id": "4a6db2c3a2172d5b",
-      "sourceType": "earned",
-      "sentiment": "neutre",
-      "risk": "LOW",
-      "firstSeenAt": "2026-12-15T04:59:54.413Z",
-      "isNew": true,
-      "baseline": false
-    }
-  ],
+  "newMentions": [],
   "alerting": [],
   "manualWatch": [
     {
