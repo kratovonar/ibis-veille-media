@@ -2,6 +2,24 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis hotel",
+    "title": "ELP Advises SLK Group: Pullman, Ibis Bengaluru Airport Deal",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkk2S3ZnWEdDT1Y3aGhpM0M3em9ydjJVVGRsQVc3RTNwcjY3eW1XajNpYU03cl93N3V6ZFNvZmZpZnNfeG1uOHVsMnd1YnhrY290MXBUNjFxSzJIUnIzQm4wT09PeFhTczFDSHYxVzVCenBtVExCbkdEX2VBNm9DS2lYcy1aTGxyQjRfaW50U2wtZk5HYmVXX2VCSUZ6RjhMNUt5WUJxRkMzSEVsSUJMcV81Slk0X2JhN2t4WkRrMV92bm5PRnc?oc=5",
+    "snippet": "ELP Advises SLK Group: Pullman, Ibis Bengaluru Airport Deal Wansom AI",
+    "author": "Wansom AI",
+    "publishedAt": "2026-12-07T10:28:06.000Z",
+    "id": "03093d13ed4fcb7b",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-16T07:42:54.964Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Casa dos Animais de Lisboa",
     "title": "Burlões fazem-se passar pela Casa dos Animais para extorquir donos de animais desaparecidos",
@@ -14,7 +32,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +50,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-16T03:41:49.952Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -8974,24 +8992,6 @@
     "author": "The Loam Wolf",
     "publishedAt": "2024-12-09T18:13:51.000Z",
     "id": "e5c743892a23fb10",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-06T15:53:38.743Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "ibis hotel",
-    "title": "Construtora lança Ibis no Vale do Paraíba (RJ)",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNk5XcXJ4X0lyUmNVSlRSU1kybDIzajByVXhXTzY4Z2wwblVtZDZLX3l0RE1rUkt3ekJqa1ptV2Z5NHBNOWdoUy1aOW5LMndZMWhOZ3JNaWJPX09RdklZWFRsMHFIWWdPY3FGNkVUaUFTQjg5bFd3ZmpNWkN5eldOaUZYNEF6dVBkWGNQSkhiV1kwcFRyUmhiUzhNaHJ4WWxTdkk1VTdiaUZ0YVJpeXpEQ2htUXpXZ0tyT1E?oc=5",
-    "snippet": "Construtora lança Ibis no Vale do Paraíba (RJ) Panrotas",
-    "author": "Panrotas",
-    "publishedAt": "2014-09-02T07:00:00.000Z",
-    "id": "ea231ef0f7c58164",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
