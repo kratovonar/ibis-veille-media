@@ -4,17 +4,53 @@
     "platform": "news",
     "language": "pt",
     "keyword": "Junta de Freguesia de Arroios",
+    "title": "Mercado de Natal de Arroios passou a designar-se Mercado Comunitário de Inverno para não ofender a comunidade muçulmana?",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcWJiRmIxbmxlX0dRMjZROVg5bWhxOTNpbUNKX29HM2hyTUc0NjRGRXpEaWVoSWFnbl9pRGg1S3FtMDJpSGdaTTJjMEJZUlBfMmd3NE5tc1lGOVRVU29NSUxzTExwMlI2bVRqVFN3dGY0ZE1LNkZqSmVCZi1KdlJxV3Q2R3RpMG9kUlgyZzJkWmgyTzRjNFh6d0wteFgwLXhjZTNJeTJ1ZldpZE1LU0tZRmR1bW9lMkdJVngzeUI4dS1sYzQzY19INFl6Q2ZoOU0xU056WTJtTmV6YVliZFBiM1hPaklJcHFCWXdr?oc=5",
+    "snippet": "Mercado de Natal de Arroios passou a designar-se Mercado Comunitário de Inverno para não ofender a comunidade muçulmana? Polígrafo",
+    "author": "Polígrafo",
+    "publishedAt": "2025-12-19T08:00:00.000Z",
+    "id": "6019d1129280dbc1",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-18T20:34:22.076Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "IBIS Painting Highlights Exterior Property Protection Following Palm Beach County’s Record-Breaking Rainfall",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeWpxMUNualdrelVjcW02aU9vbldYbG1MNnBKaDRNNlhFRTgyRjR6dHhEN1k4dU1XckxLRXRaNzFNc09yZmR3Umprd04xd1JlRWRSTUVITHRFaU54dk1wMHJJSUY2Q2xqcjdEZlNWRG5HVVRPdUozampHeUMwSnhwRmNoY21yWVE2RjZWam00ckxqbmtIRG40bFEybm5BR2taVkhVNjNmWk11elJ6ajlxQWVGMnZOMUszbmNVVHhRak9haEZiZUpCRk84Zy1tZGx1dnNXbWZfeHhRcXJSeWpKMzJzVlRxekp3NGlaRUd2M2JOdmZKNFRzbzh2WnRqZElGVHladG5xajNrd0Vpd0hIN2dBTQ?oc=5",
+    "snippet": "IBIS Painting Highlights Exterior Property Protection Following Palm Beach County’s Record-Breaking Rainfall FinancialContent",
+    "author": "FinancialContent",
+    "publishedAt": "2026-12-18T18:01:00.000Z",
+    "id": "ab4f10b99debfeb3",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-18T20:34:22.076Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "pt",
+    "keyword": "Junta de Freguesia de Arroios",
     "title": "Junta de Freguesia do Areeiro felicita agentes da PSP na intervenção do assalto ao Novo Banco",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQjlfanZQTkM4MnVCWUxVZkJ1dmxNTmItbnNvd2I4M2NKZC1fWndJc3FXOWZmaFgzUGc1R0hUQk9VTmd5VTVyemo0cTkwcTAydFIzeWNqSWRsdFNsaUF3THJibWlvTnhQQkdXVzNwZldBZGliVVNscVRvYkpEUVduT0RvaHZfR0YySkRaMUNad0pEWkg0eWpzSk1YdU1MVEExU0tfeXBMV3V3VzJPei1tMG1yRUY2MUotRnA5QkFzU2FEX1U?oc=5",
     "snippet": "Junta de Freguesia do Areeiro felicita agentes da PSP na intervenção do assalto ao Novo Banco Diário do Distrito",
     "author": "Diário do Distrito",
-    "publishedAt": "2026-12-18T14:15:00.000Z",
+    "publishedAt": "2026-12-18T14:15:10.000Z",
     "id": "5b5dd7baa588537c",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "négatif",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +140,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +212,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -188,13 +224,13 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTnNIWXBfOHNSMVBjUmMzMmMwTFlENGVfY2VwcVJqVlNRY2RVVFFMLUVicEZLYWIyOVNjRDlheXgzSU9QdGZFdGRscnQ5eGYzUmlEVVowcmlGM0ZzQVRqRUxWR050ZDZGUVBQbjF2RUVNTVI4OWtfRTJDOHJSeGhRU1p4RVBkWjhVN2dEcnpIRENpekt0Y2MyaXJwNndKX016Z0o1azJ5VWtXcjkwMDBKWm5rc0NoM3YxNVZZeVVkMnZnWFdXYW5nUzI0WnRxRkU3SWtLa2Y4RkdTTG8xTm5OMg?oc=5",
     "snippet": "Under their wing: the human 'mothers' who led an ibis odyssey Winnipeg Sun",
     "author": "Winnipeg Sun",
-    "publishedAt": "2026-12-18T10:00:55.000Z",
+    "publishedAt": "2026-12-18T04:00:19.000Z",
     "id": "db62c3f171a33df4",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -212,7 +248,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -230,7 +266,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -248,7 +284,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -266,7 +302,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -284,7 +320,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -302,7 +338,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -320,7 +356,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -338,7 +374,7 @@
     "sentiment": "neutre",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -356,7 +392,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -374,7 +410,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-18T14:58:30.111Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -435,7 +471,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN2lCU2g3Ti1aR2xJUlpiWmFxWXBpbE5vVlAxN2k0UXdwZ2FZV0dfTHJrNHR6M1hKUGd2WFFTcUFmN3A1SHdDYk00OU9kT2pwQnhndjRJek9GLVI0SGxCOHZxUjNSMDA2OTNXVDhvbGpnQzB6WG9VNHdMdWZOeVZFWXhXSklwLXNtV1I0MWVuXzRhLTNHakFwemVzZEotN3BJdG1rbUY1MXoydm5lTGpaZlB3aU1KRFdRemhOYkxpUlFtQWlfNm1PZ0NSVG1Dc0p5VTdtaGpJSVpHaXlYSXBCbm1B?oc=5",
     "snippet": "ibis Styles Ulaanbaatar Polaris: First Hotel in Mongolia to Achieve Green Globe Certification Bergen Record",
@@ -1407,7 +1443,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Accor tem ofertas com até 50% de desconto em hotéis durante a Black Friday",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3c0aUZ6dFI2dDNmSXFCNWFVNTJWaW1YbHAycHJJNHdBNW5oMDRiTU0zRGlRLXRQRlNpZTV4cFE5UTVydlBObkpJTDAwYmpZQmNiWnowVjJzNWZkNUxRVHBjYTBmb3BOYWtZUDB6QmVMTXNDaVJqZzRjbU44V2pxaWcyWDNpZ2NLSmJjSFFRc2xoZklSRVN4c3JXcUhCS2ZUZUhOM1UySkp1em9uOWl4UnpRQThBOEhXbENLcW83QnpLTlFxbFNpUEhVRmpwWndnSnhKQXp3RndVcGRYTHdIRXMxTWhhSC1XX3IybmE1YmVpQXJMZkw4bGFKTQ?oc=5",
     "snippet": "Accor tem ofertas com até 50% de desconto em hotéis durante a Black Friday Terra",
@@ -3228,8 +3264,8 @@
     "keyword": "ibis styles",
     "title": "Brigade Group signs Ibis Styles Mysuru with Accor",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZTNLc1ZmS0drZzl3TmFMUUpiem9RV1hqYUduTmRNaTl4OVlaYTFVWmMwblUyUXBTby1CM3NNdGhNcEgzUmdVeTlTd2Exd045YVZLRVROZjdhaWdYQ1FxQmlDVVVORmxtaDFxYUFvWGFnSTZYUGZyam9Nd0w1Zlpicy01LXd4NEV2aTdsdEdhQ0ppbDZBSnBpU2t3X3Btd1NoaGx5anlWYm5kY1JET2RwOG5fUmI0ZmR2QzZXZdIBwgFBVV95cUxNamszWTB4aDFwS3FFQzlkSkFOZkFnOVlLME1kc05BTzRramNTSFdMY2VrQ1pQamhWS1ZqZFBTN3pPdWJDc0x6eFZCWlVsVVFpTnhYXzhKNFhKOTJYdFhOSzhLenRXRUNheS1HcGEzcExyWnF2cVNfSmMwajZ3YXJyNXRjSkEyRHczVHBoWHFWV2h3M0h2UksyZmtUZFdNV1V3aXdCdHI2RExmNi1rM19ZTG1SZi1ucVlPSVBvQlExM05wQQ?oc=5",
-    "snippet": "Brigade Group signs Ibis Styles Mysuru with Accor ET HospitalityWorld",
-    "author": "ET HospitalityWorld",
+    "snippet": "Brigade Group signs Ibis Styles Mysuru with Accor ETHospitalityWorld",
+    "author": "ETHospitalityWorld",
     "publishedAt": "2023-12-07T08:00:00.000Z",
     "id": "007c281cc7845077",
     "sourceType": "earned",
@@ -5187,7 +5223,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "hotel ibis",
+    "keyword": "ibis",
     "title": "Hotel Ibis Sorocaba anuncia fim das atividades após 26 anos na cidade",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUIwRldicGpJbEZrMjhBcmx5YnhXaXV3ZGl3UEc0QVM2d1FSVWk3NFlqUzJPczNrWjFIOVR0bmtMN3dpYVpWSkpiQ2Rodm5YMk9kRFExZHY4Q1ZlWVdYQW56eGRzQnV6TVlEZktXVV9IeUtYejdEUXZ4OEdZVHhMMGF2RzlsVk9zV2V2V3dtVlpoR1p3SUswYXo5Z9IBqgFBVV95cUxPNGdHUTBEd1FvUG1fVTJPZE9Sb0k2a2pxRWM4XzZwbVkzZXlkOEpPdEUxQVo0SzEybWpoNExwQXd3TjJTV202RXRGNmZheEFJM1Z5T1Y2d0tBZXRySXpCLUxKajV0cUpEVmkxSEpnR0dlOXR3UF9NWTNxMTgyc2UxaS1rNkdDU003X1poTjNvZ2dqUFFLZWlDMktaNGEtYTFWMHJGTGhRVl9hdw?oc=5",
     "snippet": "Hotel Ibis Sorocaba anuncia fim das atividades após 26 anos na cidade G1",
@@ -7959,7 +7995,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis",
+    "keyword": "ibis budget",
     "title": "ibis Opens More Than 20 Hotels Across Europe as Development Pipeline Exceeds 120 Properties",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWVpCOGN5eHEzdEVma0RNZWtUTEtub2lQN0RWdUhHY0hfUlpiUm0zTjRxUWt6TlpwcW1KSXliZmw2bHdTYXJsYzBrbENzNnF3V0xWYzlPdzNrZHpVbWg1OGtMUGhONnRyT0dsVlAwUXlXbXVZQVBzX0tPMHNSdk1VejNGWTFJcGtpbWtUN2t0dzFQcFdUT0dZeWUtUVoyc2VmOUt6MVVsSWloRFQxYTQweTdXZklCTUFsdDUxLVRLV3FtMTB6T0FRaDR5amlKdkI0S0F1YUNjbWhCaDQ2?oc=5",
     "snippet": "ibis Opens More Than 20 Hotels Across Europe as Development Pipeline Exceeds 120 Properties Accessible Hospitality Alliance",
@@ -8960,42 +8996,6 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-11-14T15:01:07.438Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "Casa dos Animais de Lisboa",
-    "title": "Câmara Municipal de Lisboa alerta para fraude em nome da Casa dos Animais de Lisboa envolvendo pagamentos ilegítimos",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGhjR0VCTjd4UzhzZmM5MGppQTJydmdzZ1ZZOVU4ZzZTVWcyS0lNTkxVeno3d3AwZFFxM3k1RGRXZDdKQWpqb3BwZnVjUkJjcHRlcW0xRXJETHJEeHliYlo3cGJXOTVoTFFYOWRCNFVUUmZuaElUdDhURktvZVhnZEJjYmFVVnpVOVFka2Q4aEtLZ05kUDVvSjhPaWllYW1UQk1WbExEbjZJSWlfNlVIeHFFLVdGa0FjUEFOSW9XQm8ydEoxSzdUQ0o2cDZmVGpaOTktQm05VWRsRkgtU0J0WlVpRmktWFE?oc=5",
-    "snippet": "Câmara Municipal de Lisboa alerta para fraude em nome da Casa dos Animais de Lisboa envolvendo pagamentos ilegítimos Olhares de Lisboa",
-    "author": "Olhares de Lisboa",
-    "publishedAt": "2025-12-15T08:00:00.000Z",
-    "id": "5ade7af3659b8db3",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "MODERATE",
-    "firstSeenAt": "2026-11-13T16:16:27.491Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "hotel ibis",
-    "title": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcS1rZnI4R1RqWUFINGI2LWVINlJyTHFqQkFEYk5HWWNMUFJvV1JyWDFiNi0wVkJsR19EWHpkcXFmV3FsdEpBZXloUW9Gb0E3OHlpYjBDZjBFa0FHQkpPTG1VOWY0SkpBYjJUbGhLNkRYMVN3QU84M2JsOXhUOE1TdEV3VWNfb3ZLaWxaZFFqX19vNllBVkpfSXFzZ0xrYldhaFVDLVFfNUk4YmlHNU9MRlVWUkhLZlNQWFlza0stMA?oc=5",
-    "snippet": "Hotel ibis está de volta a São José e prepara reabertura com 136 quartos no Shopping Itaguaçu Agora Floripa",
-    "author": "Agora Floripa",
-    "publishedAt": "2026-11-12T08:00:00.000Z",
-    "id": "21c8b48ebece214c",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-13T16:16:27.491Z",
     "isNew": false,
     "baseline": false
   }
