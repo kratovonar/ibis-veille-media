@@ -2,6 +2,42 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "Industry veteran Tom Morgan retiring after four-decade career",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM2V2Vmd4ZF9PUWptLWY1c0YtRXY3cUloWGtOYWtlT3YwWTdEN1p1dFlPSHVQU2NkRVRpOUhYRTJIY2xCeXhyQzZJM1hRbnZTeVA0OVpmdnExUFFNWDhoRm93d3RZNVRBTGtOUEN1VTZ4TlJoamt1cTF2VElNXzFVQnRKNWRhV3dVX0ZuSVpVTUdYX1NYTnF1QzZxUnVYd0hRZE5CN0Y2ZjBHZlV3cGlpbU9qem9IOGJGamc?oc=5",
+    "snippet": "Industry veteran Tom Morgan retiring after four-decade career Bicycle Retailer & Industry News",
+    "author": "Bicycle Retailer & Industry News",
+    "publishedAt": "2026-12-21T16:15:35.000Z",
+    "id": "a4095d8131b29594",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-21T23:04:09.363Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "The Club at Ibis Hourly Forecast",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOG5RNW5YRVZQdnZ0d2kwWWRVOWtBdm9SLWt0Z0V5ckpycFA2Q2xHQVFnaGRrUUUxX18wT1lMZ1NqNWNRSFlfSHZ4UzFKRWJad016SThDWkVqaHpndWlyUlVBTzhHaU1YWDZ6cnFVdFh1NTJfaklCT3lYTFNZbUk1Qk91SUY?oc=5",
+    "snippet": "The Club at Ibis Hourly Forecast The Weather Channel",
+    "author": "The Weather Channel",
+    "publishedAt": "2026-08-21T09:42:25.000Z",
+    "id": "f6cf7b6bfc526e6b",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-21T23:04:09.363Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Casa dos Animais de Lisboa",
     "title": "Casa dos Animais de Lisboa apoia projeto PET Friendly",
@@ -14,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -134,13 +170,13 @@
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGJVbEwxalg3QWpZWTc5bDRkWDUzOFRZNlRCcEI0blI4S3d0R21JQTFyNGQtY05oQldpTzAyc2N2UTVPVlJZRUVDekRudkZNaDhuN2lHc3BnbVhjSHh5MHZCOUdIYW1zMVQ3ZzhINkdIa1AxZnNPakNEVklud2ZPR0RjODJXX0trV1V5c0tXbEZaR0FZNVUyWmEzdDRrak5UYURN?oc=5",
     "snippet": "A flock of glossy ibis drops in on a St Martin’s flower farm CornishStuff",
     "author": "CornishStuff",
-    "publishedAt": "2026-12-21T13:24:05.000Z",
+    "publishedAt": "2026-12-21T13:27:09.000Z",
     "id": "0a5564b49779ab31",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,14 +194,14 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis styles",
+    "keyword": "ibis",
     "title": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU1HNTdhWkNvaUtILVdLeEoxUWF6UmhRb29XSlJ5R2RSazVzU3ZQWEphcXJJaXI4RkJzYjk5S01TNUNLT0xVcXV6bWpFNkc2U2U0Ul9vbHFISm5uTDdrVFNBZHRCWE4xYUJiSGg3eVdjUVlQUEMtTVE4c1BNQ2xZUmJIeXFZelJaSGhsclJwSGEweE5UdnhTdHVlS0I5bmc5UU5zeE11WXlLaHlH?oc=5",
     "snippet": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia Hotel Management Network",
@@ -176,7 +212,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -194,7 +230,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -212,7 +248,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-21T17:52:22.071Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -2019,7 +2055,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "pt",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Accor tem ofertas com até 50% de desconto em hotéis durante a Black Friday",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd3c0aUZ6dFI2dDNmSXFCNWFVNTJWaW1YbHAycHJJNHdBNW5oMDRiTU0zRGlRLXRQRlNpZTV4cFE5UTVydlBObkpJTDAwYmpZQmNiWnowVjJzNWZkNUxRVHBjYTBmb3BOYWtZUDB6QmVMTXNDaVJqZzRjbU44V2pxaWcyWDNpZ2NLSmJjSFFRc2xoZklSRVN4c3JXcUhCS2ZUZUhOM1UySkp1em9uOWl4UnpRQThBOEhXbENLcW83QnpLTlFxbFNpUEhVRmpwWndnSnhKQXp3RndVcGRYTHdIRXMxTWhhSC1XX3IybmE1YmVpQXJMZkw4bGFKTQ?oc=5",
     "snippet": "Accor tem ofertas com até 50% de desconto em hotéis durante a Black Friday Terra",
@@ -2780,7 +2816,7 @@
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXlfaFJMd1FuUDVMbEZTM0NYb1NRU1Z4bm1zVFFwalplcF9pb1NfbGp5ZzlVUS1weDhpQ0lmQzhnMDRhT3hIX1ZUZk1uMjFOSThtMnY5VDZzZTBpc0FMRnNpeXVVQ1FSSTc1c1V4N1h6dlZYcHhuOGlISGpEc1hHMWJybUJrSXZjRWJ3OU9ZVTB4TFpSdkVsRmx1Ujd5dUU?oc=5",
     "snippet": "Vai viajar? Confira hotéis ibis Styles com piscina a partir de R$ 171 Pontos pra Voar",
     "author": "Pontos pra Voar",
-    "publishedAt": "2026-12-08T22:00:11.000Z",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
     "id": "ab29ed4dd558a5cb",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -8956,42 +8992,6 @@
     "author": "Salt Lake City Weekly",
     "publishedAt": "2026-11-11T08:00:00.000Z",
     "id": "24236d1d20d4a8f3",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-17T17:35:39.896Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis",
-    "title": "VIDEO: Giant Ibis recorded for first time in O’Kokir community protected area, Ratanakiri",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamZGU25za1EzRU9jS0o3WUVMTXVPalhRMjdoa0pKd3VHV0xlMFNsb0RrYUJwUVZFdUVLeGt2ckRqWEtQVmxWYnQ1X25aOXpZTzNRTUczeDhTcFpLWVNuTW5mMTVxNW1MaFBoTGNYVGhaci1MRTJ5M3F0Y0VyN3hLTEY1U19fcE5CcHhtZkx1dFNoVHZnbkFxQ01neTgtODJ5cG92d1Fsd1NGTUwyeUtxWUJ1ZFpzRG42T2xEQWNGMElLcENC?oc=5",
-    "snippet": "VIDEO: Giant Ibis recorded for first time in O’Kokir community protected area, Ratanakiri Khmer Times",
-    "author": "Khmer Times",
-    "publishedAt": "2026-11-16T17:02:11.000Z",
-    "id": "218e611436798c7c",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-17T17:35:39.896Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis",
-    "title": "Protect the giant ibis through the pandemic",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FQXpMUXMyQy1Jdko0ZmtONEFnYTVoaUEwTV9TaV9nejRHOUY4c2Vaa1YzMUJVZzlmZTRpVmxKWC1tQ2ZuTmFDc1Z2NUtqVmUwbko0RTIwaFRqZnlNVVhOZw?oc=5",
-    "snippet": "Protect the giant ibis through the pandemic Science | AAAS",
-    "author": "Science | AAAS",
-    "publishedAt": "2021-09-19T20:28:23.000Z",
-    "id": "514dbc3c0a0d916d",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
