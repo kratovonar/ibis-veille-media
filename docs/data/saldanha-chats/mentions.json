@@ -2,6 +2,24 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis styles",
+    "title": "ibis Styles Johor Bahru City Centre Opens in the Heart of the City",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWNyTHMxQjhhTjFLMU1MVG9XVGxTaV9ZTW4xd1d0RExLMlRZU3pEaDVIZXV1dGhUTkVVdDMyeTA0M1NwTlJqSm9lQUQtc2Jod29yWG0tOUtUdkFwQm42blQyRnd6RGF3YkF4c0NUb2Z1Mlpid3RVMDc1b0ZNUWRqR0Y2MHRmVTVOa1lIbW5XYVE0S0cweUdNOU5qbWxHXzFPWUpRejJVUlhvWms?oc=5",
+    "snippet": "ibis Styles Johor Bahru City Centre Opens in the Heart of the City Newswav",
+    "author": "Newswav",
+    "publishedAt": "2026-12-24T01:32:51.000Z",
+    "id": "07b9613163f032a7",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-27T20:42:57.460Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Casa dos Animais de Lisboa",
     "title": "Portal Lisboa.Pet sensibiliza lisboetas para o bem-estar animal",
@@ -14,7 +32,7 @@
     "sentiment": "négatif",
     "risk": "HIGH",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -44,13 +62,13 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbjctNF9zelJQM0NTdmpNMlUtcDd1Q194TXJ1VDZURWZ4U1VGeWhqcGxKdVRwVVl4YTNZYkxKc1hWd00tUk94RmZVMVF5dzNnX1lXbklVdER3QXlNY3ZPU2R6bDF6WjJVc01WcDMyVzFtSnA3M2p5UElwNGx3SC12VEQ5aC1ydw?oc=5",
     "snippet": "Praticidade na viagem: hotéis perto de aeroportos a partir de R$ 231 Pontos pra Voar",
     "author": "Pontos pra Voar",
-    "publishedAt": "2026-12-27T12:00:37.000Z",
+    "publishedAt": "2026-12-27T18:00:46.000Z",
     "id": "ca674c456a2c689b",
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-27T15:17:02.626Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -8978,24 +8996,6 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-11-21T16:06:52.980Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "Casa dos Animais de Lisboa",
-    "title": "Provedoria dos Animais de Lisboa incentiva denúncia de maus-tratos",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnA4OGFMNjhKdWVzdVZIX2p5dnBkRHZTbS1hR040bnpqMW5ubU1DRV8tVWotc2EyWFRSbmg3Nl9tV1FqNUlkQjBFRXVnMlBwSm45bVZOYnhweloyLU44aGZvS0Fwd1otTmJxakdKVUM4MTJqN2VHMEFwRTJReWNlS1ItYVA2M01TRGJzQ2s1cHBWZU5Rc3MzdEptcnVGMGswQVI5MEl1UHdEMVU2MDVUeWUxM0h0MTVJcHRUUw?oc=5",
-    "snippet": "Provedoria dos Animais de Lisboa incentiva denúncia de maus-tratos Municipio de Lisboa",
-    "author": "Municipio de Lisboa",
-    "publishedAt": "2026-03-17T07:00:00.000Z",
-    "id": "eeb667acb5c2b317",
-    "sourceType": "earned",
-    "sentiment": "négatif",
-    "risk": "HIGH",
-    "firstSeenAt": "2026-11-20T22:41:22.162Z",
     "isNew": false,
     "baseline": false
   }
