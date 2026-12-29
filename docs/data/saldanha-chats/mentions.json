@@ -2,6 +2,42 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "Palm Beach waterview condo lists at $2.2M, turnkey with a few exceptions",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNX3M4UVI0andXYkhlM0ZPNk0xWUE3ckp6bGEyOEhjQmRrQmd0ZmVHQUtfTnliNTJIUm1jNXFZbmhvRkwtdmxuTlR0TFZ0d0ZtTVdoT0U2ZGk1eFZTQ09hTkZhYkRVeEY1TzZvRzNici1Bem9acFRBaE5pQzY5ZUZuX0JkMWZMenh6SFhFcXFDaDJtWEh3U0tHVFpfaVdLVkdETEZaRTJVa0hqalduOFU3Z0M4blNxb3d2R2RwNjhlVnRDVlppWVo1NG9wQkZtb19yR1pPM3E3dGVxdGRDSTJ0V251M3dLdXVoVVpaazVfYjUxTE1oQ1ZOcjdn?oc=5",
+    "snippet": "Palm Beach waterview condo lists at $2.2M, turnkey with a few exceptions The Palm Beach Post",
+    "author": "The Palm Beach Post",
+    "publishedAt": "2026-12-22T02:50:00.000Z",
+    "id": "c38bb419826777dd",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-29T00:38:12.415Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "pt",
+    "keyword": "ibis hotel",
+    "title": "Empresários apresentam proposta de construção do Ibis Hotel em Ijuí - Notícias - Independência",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjJyRnpiOEx5VkhQdy15RU5JMV94UnNlTC1tcEVucGNtTjFQZlNOZjFVX0RMSmhIUkh6a2hBcjhBR0RBbXZ4Ui03TGxEVU1qamw0M1VDdUpydF9UQmsyUmpBTktHYWJEVkZvbUFOb0NUMU1TMWlfMXRjN04wOTBHYWQxVURRV0VlX0FNZEMxYmxDVkN2ZjEtelktRDlZQjBYeENsOEZEZl8tZkwxNldMQ1JfYi1RaDVCRDRQZlkzYUZzYWRjdjdJRXlORQ?oc=5",
+    "snippet": "Empresários apresentam proposta de construção do Ibis Hotel em Ijuí - Notícias - Independência Portal das Missoes",
+    "author": "Portal das Missoes",
+    "publishedAt": "2025-07-09T10:33:13.000Z",
+    "id": "d79e079a813f312b",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2026-12-29T00:38:12.415Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Junta de Freguesia de Arroios",
     "title": "Ativista processada por acusar autarca de expulsar imigrantes que dormem em tendas em Lisboa",
@@ -14,7 +50,7 @@
     "sentiment": "négatif",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -176,7 +212,7 @@
     "sentiment": "négatif",
     "risk": "MODERATE",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -194,7 +230,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2026-12-28T18:57:27.894Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -1353,7 +1389,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU1HNTdhWkNvaUtILVdLeEoxUWF6UmhRb29XSlJ5R2RSazVzU3ZQWEphcXJJaXI4RkJzYjk5S01TNUNLT0xVcXV6bWpFNkc2U2U0Ul9vbHFISm5uTDdrVFNBZHRCWE4xYUJiSGg3eVdjUVlQUEMtTVE4c1BNQ2xZUmJIeXFZelJaSGhsclJwSGEweE5UdnhTdHVlS0I5bmc5UU5zeE11WXlLaHlH?oc=5",
     "snippet": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia Hotel Management Network",
@@ -8959,42 +8995,6 @@
     "sourceType": "earned",
     "sentiment": "négatif",
     "risk": "HIGH",
-    "firstSeenAt": "2026-11-21T16:06:52.980Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "Casa dos Animais de Lisboa",
-    "title": "Vacinação antirrábica 2026",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSU9tSVFEUThSbUxYWUZfQmJLVzFONlM1MklqWVh1WEh0LW1uUmdldlRYb3NmU3c3d05vTTd5UGQwX2ZfOVV2TUYxWTVHSE5uUlZYLWw5V21fMlpBQlZTVHFZX21GUjI1aERnQ1laQmRSeFhNeUZuanotUmF3Xy1NOU02dWd6WVE?oc=5",
-    "snippet": "Vacinação antirrábica 2026 Municipio de Lisboa",
-    "author": "Municipio de Lisboa",
-    "publishedAt": "2026-10-27T13:37:57.000Z",
-    "id": "98c8d51435244cbe",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "MODERATE",
-    "firstSeenAt": "2026-11-21T16:06:52.980Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "Casa dos Animais de Lisboa",
-    "title": "Lisboa promove adoção responsável no Pet Festival",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVptYXA3TFhBaWZHcmN5Q1otbWdhZ2RLR1M0MFVrNWRSMHQ3SE9RSkFJREQzMkFSdC16UDRpTXlBd2hhLWd0aGJHZkRTNE95cVFnZTBRUGtUVG4wOFViamRIY3YyeFppM2NnMjFBV00tdmJPNW9Kajk2Qjdrdi1ROExleDU0aXhkZ2pkZHBlTHgwVlpMelR1bEY1MGtNUTFGZDc3WENn?oc=5",
-    "snippet": "Lisboa promove adoção responsável no Pet Festival Municipio de Lisboa",
-    "author": "Municipio de Lisboa",
-    "publishedAt": "2026-02-06T08:00:00.000Z",
-    "id": "9d39b1ee48915120",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "MODERATE",
     "firstSeenAt": "2026-11-21T16:06:52.980Z",
     "isNew": false,
     "baseline": false
