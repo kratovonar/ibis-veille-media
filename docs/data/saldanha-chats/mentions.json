@@ -2,6 +2,42 @@
   {
     "source": "google_news",
     "platform": "news",
+    "language": "en",
+    "keyword": "ibis",
+    "title": "Crested Ibis Come Back: From Just Seven Globally to Seven in a Single County",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjRLUkRGUU9wLUU0YnZHdjBqb2lDLTlRR3I1OVBCTEFLS2xYZ3dNQXRBel80VnV4b191b1JPaUlYRk1kd3NyU1hiRURFR0dSaGxOYTVOd1RGMThEeDhyLTdJRFdlMXhuaWV2S3draU1xMG9HSGsyZWRUejdmdGlTZXdrSS1sUUNQcGJvTkR3RWg5YVFtYm54S0M3UVNXYUtlUmhjNw?oc=5",
+    "snippet": "Crested Ibis Come Back: From Just Seven Globally to Seven in a Single County The National Law Review",
+    "author": "The National Law Review",
+    "publishedAt": "2027-01-01T16:44:06.000Z",
+    "id": "76322970e23d0c34",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2027-01-01T22:17:52.806Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
+    "language": "en",
+    "keyword": "ibis budget",
+    "title": "La Vie lifts Southeast Asia portfolio with Accor",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGlHT283SWhzRDBmZzFyRE51emlEb1pLUTVONENySnJUOHllZnViazB6QXJ6RnNiT3B1WGNMTGNqcUlxTmVCeUd2M2ZHLWtSVmVfNlk0cnFzcTJLQ2c4a0ctTVlzU0FHcjR6N0pYMkZadVNqRmN2LTNRRVN2Z1hXUjVhUTN3Um8xMTR6VVpVNTlETkxBenBUcjBZTQ?oc=5",
+    "snippet": "La Vie lifts Southeast Asia portfolio with Accor www.hotelmanagement.com.au",
+    "author": "www.hotelmanagement.com.au",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "id": "83b14ffd25da021c",
+    "sourceType": "earned",
+    "sentiment": "neutre",
+    "risk": "LOW",
+    "firstSeenAt": "2027-01-01T22:17:52.806Z",
+    "isNew": true,
+    "baseline": false
+  },
+  {
+    "source": "google_news",
+    "platform": "news",
     "language": "pt",
     "keyword": "Casa dos Animais de Lisboa",
     "title": "Testagem à COVID 19 aos trabalhadores do município",
@@ -14,7 +50,7 @@
     "sentiment": "neutre",
     "risk": "MODERATE",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -32,7 +68,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -50,7 +86,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -68,7 +104,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -86,7 +122,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -104,7 +140,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -122,7 +158,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -140,7 +176,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -158,7 +194,7 @@
     "sentiment": "neutre",
     "risk": "LOW",
     "firstSeenAt": "2027-01-01T16:38:10.565Z",
-    "isNew": true,
+    "isNew": false,
     "baseline": false
   },
   {
@@ -1160,7 +1196,7 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWxNUWhWam01UGhIZS05aG5iRUxMQnNqZWdWODk2bU93SGRteF9JYkZFUHlxUFl5ZldheUt3V1VtbXBvS29vNkhnVVdZNnR0eGVYd3NWSWxHQzdGQXJhVnlBM2F2elRVRURHNUdCN2Z4QXZFZEUxcjlJaXBZQkJaREVxMTBaODZBS2FFVkw1OFhoSHRPemtKdGdWRnNCT3U4RHdQVTduNTJnUFgzZldBcXpXNXRONzg?oc=5",
     "snippet": "Portal Lisboa.Pet sensibiliza lisboetas para o bem-estar animal Municipio de Lisboa",
     "author": "Municipio de Lisboa",
-    "publishedAt": "2026-11-19T08:00:00.000Z",
+    "publishedAt": "2024-11-19T08:00:00.000Z",
     "id": "623175e926a56666",
     "sourceType": "earned",
     "sentiment": "négatif",
@@ -1970,7 +2006,7 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZnJzQXU1cVVVU3dnWUZaSko2TU5uS1ctQ29xZFppWXEyNFlJNjB6Y1ZQeFdjT3hzaGVlSFg1bW1KVjJQWm5xd3l1d0pfVmdHOEQ1LVdqa3luZ2NfT0EzR0Z0dnJpdkVxeTVPNVVnTHc1bXlBczB0M0xHb0lWVEU2UkVSb2dQanM1bHJhdzQybm9zNk42VXpTTXFtazY3VlRLQ1JDQm9vdUJvV1BwMXdXNDV1YWdDWHkxcnRUZGlfVUpOQmtk0gHTAUFVX3lxTE5YMmNRVnE4RlQzRFV2LURxWkZ4aHZGbGZSZnExZUtQUjZaak54bFlIN1VsRVdxazdaclVMS3FBSWR0bUdUaW5ZenNTVnlFaHdLTTZ2WnpJZGpwLU5kb2YyRjJ6ZXJIRDc2NmRTM3V5d0Y3cjRDTUk2aTI3YW5NZFMtcXB1OXJsalVtZEFaUjR2Zm5WNjZsN0MtLTVrTU9PVEMtQkI2WHM2U0JMR1laR2pHX2djOC01N0ZFRDYyNnBKU0k1R2FCY1lQcGJuVm5xX2hMT2M?oc=5",
     "snippet": "ibis Paint X premium: veja assinatura, preço e riscos do APK para desenhar TechTudo",
     "author": "TechTudo",
-    "publishedAt": "2026-12-22T04:00:02.000Z",
+    "publishedAt": "2026-12-22T08:00:00.000Z",
     "id": "273465b798fb12ef",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -2181,7 +2217,7 @@
     "source": "google_news",
     "platform": "news",
     "language": "en",
-    "keyword": "ibis",
+    "keyword": "ibis styles",
     "title": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Zemk2OXVROVdxSnFseDlEZFZuMU1FTFN2YUEwUTUtcWdEYzhCUkdsT2VINXJycjJCQ3lDek9ZY01jSXBscE9Bc3dtX2JoOTJadmI5aXBQZndpNndHQUhtNXcySzViV0RyOFRHcGpLYk5LUy1RSkhkMW5Ycw?oc=5",
     "snippet": "Accor opens 243-room ibis Styles hotel in Johor Bahru, Malaysia Yahoo Finance",
@@ -7010,7 +7046,7 @@
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcjlLVk90RlU3M2Z4OXdXSFlWS09mc3k1NVlkLUNaOFNVV0JlMUQ4S09DcGpNc0FYMHFrY3I4WG81V3owNzZhTUFocEtlVm54S0x2d1VJa2o4RHVWSWJmb3E4VzRyNGZ4eVNWQTVOTnNTZEZtcE9iNi1QN0plamlvenhhdkhtaTNrZnZaMm15dU92UmFZR3dYQWZkSm9SbDNPS2QwVzVMSlRZYXk3aEhCRnpndHFaMS05eGtNQ3BQRkg2M2J0MG9yZUVpUnNKTkJoalE?oc=5",
     "snippet": "Private buyer secures 151-room ibis Styles Canberra Eaglehawk for $16.5m - Savills The Hotel Conversation",
     "author": "The Hotel Conversation",
-    "publishedAt": "2026-12-02T01:19:01.000Z",
+    "publishedAt": "2026-12-02T08:00:00.000Z",
     "id": "2aacd882c5b01868",
     "sourceType": "earned",
     "sentiment": "neutre",
@@ -8959,42 +8995,6 @@
     "sourceType": "earned",
     "sentiment": "neutre",
     "risk": "MODERATE",
-    "firstSeenAt": "2026-11-24T02:55:26.696Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "pt",
-    "keyword": "ibis",
-    "title": "Ibis 2 - 1 Ipojuca (11/14) - Game Report",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1N4Mjh1M2ZZOUpoeHItd0RSS0wzN2t2aGcyRTh2YU5KSGtVTlVBME9CQTBSSnhiek5ZNDY3WjVmRTdUWGNYclMyYVJzRHJ4WnczcXZYc0R2dnhnRzFNc25XNGZ1amRoN1FxRWpBc3dTVm9RUWtubW9SLV9MUWFOU0F1bDVuU3RBZWFmZ2N4NEgzemdDTE1DYXRB?oc=5",
-    "snippet": "Ibis 2 - 1 Ipojuca (11/14) - Game Report 365Scores",
-    "author": "365Scores",
-    "publishedAt": "2026-11-22T18:34:09.000Z",
-    "id": "7b41b906388f2758",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
-    "firstSeenAt": "2026-11-24T02:55:26.696Z",
-    "isNew": false,
-    "baseline": false
-  },
-  {
-    "source": "google_news",
-    "platform": "news",
-    "language": "en",
-    "keyword": "ibis",
-    "title": "Martin Hall elected to World Golf Teachers Hall of Fame",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2FkWG9KMUNBaWtPNmxNZWJMd0RXUGJFMnljR2RCTGJQSXp0bm5QOXk1ajRPSjVBel95OExvRklBQlNoNGZjWDhmWEFETVo4Q1VQcGxhUlNGd3I3RnM0UVZjejc2RG4tVlY5OTBNMjl6MFB5dFRuQXBDYTVXX3NSMS1uZ2NKNDFHQzkzNkZ0WS00MGtTMnRZcktXb1JEdU5nOG5zZTUzMEQzWlpnQ1JUbjZwRmhQYm9ZNmVkVGowSS16cXNKLXpz?oc=5",
-    "snippet": "Martin Hall elected to World Golf Teachers Hall of Fame The Palm Beach Post",
-    "author": "The Palm Beach Post",
-    "publishedAt": "2026-11-23T08:00:00.000Z",
-    "id": "de4911757d3e2850",
-    "sourceType": "earned",
-    "sentiment": "neutre",
-    "risk": "LOW",
     "firstSeenAt": "2026-11-24T02:55:26.696Z",
     "isNew": false,
     "baseline": false
